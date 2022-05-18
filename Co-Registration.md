@@ -15,3 +15,16 @@ MRI coregistration is the process of linking syncing the functional data with th
   * Choose an appropriate template for your age range/group of interest when possible, please ask for help with this process before proceeding 
 
 * Coregistration This is one of the steps most susceptible to introducing error in your processing of the data, altering your ability to properly source model your data. Please follow these steps carefully and always feel free to ask for help or guidance, even just to double check that things look okay. A mistake at this stage of processing will result in you needing to redo all subsequent steps, or risk greater error in your final results. 
+
+## Coregistration Steps
+
+* Must extract/create the .sfh file from the parent .fif before you can coregister. In BESA Research, go to File > MRI Coregistration, and save the .sfh when prompted: 
+
+
+
+
+
+
+
+
+
