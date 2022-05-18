@@ -29,4 +29,3 @@ MRI coregistration is the process of linking syncing the functional data with th
 
 
 
-
