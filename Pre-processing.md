@@ -1,5 +1,3 @@
-# Pre-processing 
-
 ## Overview 
 
 Here we will be preprocessing our MEG data.  
