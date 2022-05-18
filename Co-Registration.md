@@ -6,7 +6,7 @@ MRI coregistration is the process of linking syncing the functional data with th
 
 * How many of your subjects have usable individual MRIs? Is it different by group/other variable you may be interested in (i.e., age, education, etc.)? 
 * Are you able to locate demographically-matched to other MRIs for those who do not have usable MRIs if only missing a few (and not confounded by other variables)? 
-* * Can match by age/sex and/or height/weight 
+  * Can match by age/sex and/or height/weight 
 
     Only find individual matches if you’re only missing a few 
 
