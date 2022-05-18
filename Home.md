@@ -4,3 +4,4 @@ Welcome to the DICoN Lab Wiki Homepage!
   <img src="https://github.com/js545/test_wiki/blob/main/images/homepage.JPG">
 <\p>
 
+If you have any comments or suggestions, please leave us a note here: []()
