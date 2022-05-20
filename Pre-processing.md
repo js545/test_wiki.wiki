@@ -24,3 +24,6 @@ To open the function, open matlab and type ArtifactScanTool("ConditionName"), wh
 % Here, you will ...
 ArtifactScanTool(ConditionName) 
 ```
+
+After running the function, a Graphical User Interface (GUI) will appear asking you to select the files of interest.  
+* Select the parent folders (i.e., the folders that contain the subjects’ .fif files) for all participants that you would like to process using the function. 
