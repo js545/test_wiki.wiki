@@ -1,6 +1,7 @@
 # Table of Contents
 * [Home][home]
 * [Coregistration][Coregistration]
+  * [Considerations][Chttps://github.com/js545/test_wiki/wiki/Coregistration:-BESA#considerations]
 * [Preprocessing][Preprocessing]
 * [FAQ][FAQ]
 
