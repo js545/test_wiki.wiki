@@ -14,4 +14,8 @@ Each MEG run should have its own .fif file. A run may be defined as a single MEG
 
 Note: BESA maintains directory links in many places. Moving a primary file will result in significant reproduction troubles, such as the loss of all changes you have made to the file. As such, do not change the paths of folders containing MEG data or move fif or other BESA preprocessing files once opened in BESA (exception: .dat, .vmp, .hdr/.img, .tfc, or other endpoint data files;, please ask for clarification if you are unsure about whether or not you can move a file before proceeding; reversing such an action is not always possible). 
 
-## Understanding your data 
+## Semi-automatically 
+
+The matlab function "(ArtifactScanTool)[]" is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
+
+To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure XX).
