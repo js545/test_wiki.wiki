@@ -1,1 +1,0 @@
-Sensor space text
