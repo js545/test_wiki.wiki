@@ -21,8 +21,17 @@ The matlab function [ArtifactScanTool](https://github.com/js545/test_wiki/blob/m
 To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure XX).
 
 ```matlab
-% Here, you will ...
-ArtifactScanTool(ConditionName) 
+function ArtifactScanTool(userCondition)
+%error('Im undergoing some minor edits. Please check back in 1-2 days :)');
+% GET GENERIC PROJECT/SUBJECT/FILE INFO %
+
+% check if user entered anything %
+switch nargin
+    case 1
+        userCondition = userCondition;
+    otherwise
+        error('You did not enter a condition input argument!');
+end
 ```
 
 After running the function, a Graphical User Interface (GUI) will appear asking you to select the files of interest.  
