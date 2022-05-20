@@ -16,7 +16,7 @@ Note: BESA maintains directory links in many places. Moving a primary file will 
 
 ## Semi-automatically 
 
-The matlab function [ArtifactScanTool](https://github.com/js545/test_wiki/blob/main/code/ArtifactScanTool.m) is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
+The matlab function [ArtifactScanTool](https://github.com/js545/test_wiki/blob/main/code/ArtifactScanTool.m?plain=1#L14) is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
 
 To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure XX).
 
