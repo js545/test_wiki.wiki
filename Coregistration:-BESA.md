@@ -24,7 +24,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.JPG">
 </p>
 <p align="center">
-  <em>  </em>
+  <em> Figure 24. Selecting participant folders to run the function on  </em>
 </p>
 
 
