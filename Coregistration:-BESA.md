@@ -19,7 +19,7 @@ MRI coregistration is the process of linking syncing the functional data with th
 * Must extract/create the .sfh file from the parent .fif before you can coregister. In BESA Research, go to File > MRI Coregistration, and save the .sfh when prompted: 
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.JPG">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.JPG" alt>
   <em>image_caption</em>
 </p>
 
