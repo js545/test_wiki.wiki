@@ -20,7 +20,6 @@ The matlab function [ArtifactScanTool](https://github.com/js545/test_wiki/blob/m
 
 To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure XX).
 
-```
-function ArtifactScanTool(userCondition)
-
+```matlab
+function ArtifactScanTool(userCondition) 
 ```
