@@ -20,7 +20,7 @@ MRI coregistration is the process of linking syncing the functional data with th
 
 <p align="center">
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.JPG">
-  <figcaption>This is my caption text.</figcaption>
+  <figcaption align = "center"><b>Fig.1 - 4K Mountains Wallpaper</b></figcaption>
 </p>
 
 
