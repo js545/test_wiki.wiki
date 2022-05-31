@@ -137,9 +137,33 @@ While sometimes the EKG artifact can be found in the “Original Recording” mo
   <em> Figure 10. EKG artifact on a 4 second timescale</em>
 </p>
 
+* A1L channel: regional source in the lower left temporal cortex (best view of cardiac artifact)  
+* Highlight the artifact of interest and hit the "m" key. Note the cardiac artifact topography consistent lateral and posterior/inferior of the ear in Figure 11.  
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_11.jpg">
+</p>
+<p align="center">
+  <em> Figure 11. EKG artifact flux map </em>
+</p>
 
+If the flux map looks good, it is time to perform a pattern search throughout the file for more instances of similar artifacts.  
+* Highlight artifact > Select channel > hit "SAW" button in the top menu. 
+  * Note: If you don't see "SAW" as an option, select Search > Uncheck Search, Average, Save Search  
+* After the search, there will be an average EKG pattern at the beginning of the current frame. If you scroll, this average EKG will be gone, to see it again go to View > Average Buffers 
+* Before removing this artifact we want to be sure that the pattern search did a good job*. To see what “patterns” were tagged and used for the averaging, go to View > Select > *Select the pattern that you just searched for* > OK 
+* If the search did well*, meaning that the majority of tagged pattern do look like EKG artifacts, it is time to remove the artifact. 
+* Highlight the average artifact on the left > Press "m" to view topography  
+  *Perform the correction (Right click > Define Artifact Topography > Check EKG > Press OK). See Figure 12. 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_12.jpg">
+</p>
+<p align="center">
+  <em> Figure 12. Defining EKG artifact</em>
+</p>
+
+For a review of the overall process, watch this short video. [LINK TO VIDEO]()
 
 
 
