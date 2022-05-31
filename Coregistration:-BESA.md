@@ -25,7 +25,9 @@ MRI coregistration is the process of linking syncing the functional data with th
   <em> Figure 24. Selecting participant folders to run the function on  </em>
 </p>
 
-* You will then be asked which sensors you would like the function to work with; select GRADs (i.e., gradiometers). 
+* If not automatically opened by BESA Research, open BESA MRI  
+  * Click Accept at prompt for software license warning. 
+
 
 
 
