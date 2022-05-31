@@ -44,7 +44,17 @@ When you open a file for the first time, BESA is going to show two popups:
 
 You should only see Figures 2 and 3 when you open a file for the first time. If you see either of these windows pop up in a later preprocessing step and you don’t know what to do, <b><u>ask a more senior lab member for help. This can be a very bad sign.</b></u> 
 
-On Figure 3 there are some red boxes directing your attention to important pieces of information. Firstly, the green check mark indicates that you have “Good” messages across the board. If this is the first time that you have opened this file, it is “good” that BESA has been able to find the information it needs from the fif file header and has found no existing auxiliary files (i.e., “no file” messages).  If you have completed a certain step in the preprocessing pipeline (for example, coregistration) and this window pops up, make sure the files that you have completed are filled in appropriately. If you see a red X instead of the green check mark on this window when you open a file, or if this window pops up after the first time you have opened the file, ask a more senior lab member for help. 
+On Figure 3 there are some red boxes directing your attention to important pieces of information. Firstly, the green check mark indicates that you have “Good” messages across the board. If this is the first time that you have opened this file, it is “good” that BESA has been able to find the information it needs from the fif file header and has found no existing auxiliary files (i.e., “no file” messages).  If you have completed a certain step in the preprocessing pipeline (for example, coregistration) and this window pops up, make sure the files that you have completed are filled in appropriately. If you see a red X instead of the green check mark on this window when you open a file, or if this window pops up after the first time you have opened the file, <b><u>ask a more senior lab member for help</b></u>. 
+
+The window seen in Figure 3 can be accessed later by going to File > Head Surface Points and Sensors > Load Coordinate Files. Below is the same window for the same subject after the data has had blinks/EKGs removed and has been coregistered to an MRI. 
+Note: If you see .pos or .cot files in a fif file directory or in Figure 4 in their respective positions, <b><u>ask someone for help. These files can interfere with beamforming and should be deleted before performing beamforming.</b></u>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_34.jpg">
+</p>
+<p align="center">
+  <em> Figure 4. Channel and digitized head surface point information <b><u>after preprocessing</b></u></em>
+</p>
 
 
 --- 
