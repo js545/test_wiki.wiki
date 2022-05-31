@@ -77,6 +77,31 @@ Select and move all channels that do not begin with “MEG”
   <em> Figure 5. Removal of Stimulus and Miscellaneous Channels</em>
 </p>
 
+# Filtering
+BESA allows you to change the filters that are being applied visually to your data by going to: 
+* Filters > Edit Filter Settings 
+Importantly, changing filter settings in this way does not change your actual data in any way. These filters are <b><u>purely for visualization purposes.</b></u>
+A good place to start is to turn off the low and high cutoff filters, and set the notch filter to 60 Hz with a 2 Hz width. This notch filter is to remove the alternating current frequency of the United States electrical grid; if we were in the UK/EU this would be 50 Hz instead.  
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_6.jpg">
+</p>
+<p align="center">
+  <em> Figure 6. Changing filter settings</em>
+</p>
+
+## Artifact Rejection: Blinks & EKG
+# Methods of Artifact Removal
+There are several methods for removing the blink and EKG artifacts. Two common methods that you will see in the literature are independent component analysis (ICA) and signal-space projection (SSP). BESA offers three methods for artifact correction: 1) Adaptive, 2) Surrogate, and 3) SSP. 
+To see which method is currently being used for blink and EKG correction, go to * Artifact > Options 
+Note: The default method is Adaptive, if you are a summer scholar, please switch to SSP as this will give you the most options down the road. If you are unsure if you should use Adaptive or switch to SSP, <b><u>discuss the options with others in the lab.</b></u>
+Note: While Adaptive and SSP correction both have their merits, <b><u>DO NOT USE SURROGATE</b></u>
+
+
+
+
+
+
 
 --- 
 
