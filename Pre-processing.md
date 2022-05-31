@@ -165,6 +165,28 @@ If the flux map looks good, it is time to perform a pattern search throughout th
 
 For a review of the overall process, watch this short video. [LINK TO VIDEO]()
 
+How do I know if an artifact search/correction went “well”? 
+1. Firstly, before even trying to remove the artifact, scan through the data to make sure that there are enough (i.e., not just a few blinks or EKGs) of the artifact to even remove and that the artifact is pervasive throughout the file. 
+2. When you look through the patterns that were found during the SAW search, make sure that the found patterns reflect the underlying artifact that you want to remove. These patterns are being averaged to make the average correction vector, so if they are not really the artifact of interest, you are likely removing neural data. In the latter case, this is a step in the wrong direction. 
+3. Once you have defined an artifact, examine the correction vector at the bottom of the screen. Ensure that this vector has a high signal-to-noise such that the artifact topography that you are removing is distinct. Otherwise, you are removing neural data along with the artifact of interest.  
+Ultimately, artifact removal is a give and take between trying to remove artifacts while maintaining the integrity of the underlying neurological data. If you are having trouble understanding the process and the tradeoffs, please discuss them with a senior lab member. 
+When you perform this correction, be sure to have EKG artifacts on the screen so that you can watch to make sure that they are removed.
+
+# Eye-Blink Removal
+Start by returning to the “Original Recording” montage. 
+Scroll through the data to find a blink: These artifacts are usually very strong and most apparent in the frontal magnetometers, but they are also present in the gradiometers. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_13.jpg">
+</p>
+<p align="center">
+  <em> Figure 13. Finding blinks in the “Original Recording” montage</em>
+</p>
+
+
+
+
+
 
 
 --- 
