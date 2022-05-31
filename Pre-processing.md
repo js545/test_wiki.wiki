@@ -97,8 +97,15 @@ To see which method is currently being used for blink and EKG correction, go to 
 Note: The default method is Adaptive, if you are a summer scholar, please switch to SSP as this will give you the most options down the road. If you are unsure if you should use Adaptive or switch to SSP, <b><u>discuss the options with others in the lab.</b></u>
 Note: While Adaptive and SSP correction both have their merits, <b><u>DO NOT USE SURROGATE</b></u>
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_7.jpg">
+</p>
+<p align="center">
+  <em> Figure 7. Artifact Correction Method in BESA</em>
+</p>
 
-
+To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: (http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA)[Handling Artifacts in BESA]
+Additionally, SSP is explained clearly and in depth on “MEG – An Introduction to Methods” page 49. 
 
 
 
