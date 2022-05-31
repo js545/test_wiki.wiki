@@ -7,6 +7,10 @@ Here we will be preprocessing our MEG data. Stages include, but may not be limit
 Each MEG run should have its own .fif file. A run may be defined as a single MEG task scan for a single subject, or a single condition within a task for a single subjectsubject within a subject pool. Regardless, all primary file types should be maintained within its own private folder.  
 Note: BESA maintains directory links in many places. Moving a primary file will result in significant reproduction troubles, such as the loss of all changes you have made to the file. <b><u>As such, do not change the paths of folders containing MEG data or move fif or other BESA preprocessing files once opened in BESA (exception: .dat, .vmp, .hdr/.img, .tfc, or other endpoint data files;, please ask for clarification if you are unsure about whether or not you can move a file before proceeding; reversing such an action is not always possible).</b></u>
 
+## Understanding Your Data
+
+https://github.com/js545/test_wiki/blob/main/images/preprocessing_1.jpg
+
 ## Semi-automatically 
 
 The matlab function [ArtifactScanTool](https://github.com/js545/test_wiki/blob/main/code/ArtifactScanTool.m?plain=1#L36-L46) is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
