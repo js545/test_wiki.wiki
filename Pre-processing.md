@@ -104,7 +104,7 @@ Note: While Adaptive and SSP correction both have their merits, <b><u>DO NOT USE
   <em> Figure 7. Artifact Correction Method in BESA</em>
 </p>
 
-To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: (http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA)[Handling Artifacts in BESA]
+To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: [Handling Artifacts in BESA](http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA)
 Additionally, SSP is explained clearly and in depth on “MEG – An Introduction to Methods” page 49. 
 
 
