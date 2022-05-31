@@ -104,8 +104,41 @@ Note: While Adaptive and SSP correction both have their merits, <b><u>DO NOT USE
   <em> Figure 7. Artifact Correction Method in BESA</em>
 </p>
 
-To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: [Handling Artifacts in BESA](http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA)
-Additionally, SSP is explained clearly and in depth on “MEG – An Introduction to Methods” page 49. 
+To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: [Handling Artifacts in BESA](http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA). Additionally, SSP is explained clearly and in depth on “MEG – An Introduction to Methods” page 49. 
+
+# SSP-/Adaptive-Based Blink and EKG Rejection 
+Note: Not all runs will exhibit appreciable blink and/or EKG artifacts. Therefore, application of blink and EKG correction is not required for each file.  
+Both blink and EKG are lower frequency artifacts, as such, it is helpful to set the high cutoff filter to 30 Hz for removing blinks and EKG artifacts. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_8.jpg">
+</p>
+<p align="center">
+  <em> Figure 8. Finding EKG Artifact with and without filters</em>
+</p>
+
+# EKG Removal 
+While sometimes the EKG artifact can be found in the “Original Recording” montage, it is more apparent when using a specific virtual sensor montage called “Brain_29_Regions_tww”. 
+* Montage > User Defined > Brain_29_Regions_tww  
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_9.jpg">
+</p>
+<p align="center">
+  <em> Figure 9. Brain_29_Regions_tww Montage</em>
+</p>
+
+* Edit display scales (lower right corner). Recommended 4 seconds because this shortened time scale will “stretch out” the artifact such that it is easier to see and define. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_10.jpg">
+</p>
+<p align="center">
+  <em> Figure 10. EKG artifact on a 4 second timescale</em>
+</p>
+
+
+
 
 
 
