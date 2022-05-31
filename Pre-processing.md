@@ -32,8 +32,17 @@ When you open a file for the first time, BESA is going to show two popups:
   <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_2.jpg">
 </p>
 <p align="center">
-  <em> Figure 1. Loading bar for the MEG event triggers</em>
+  <em> Figure 2. Loading bar for the MEG event triggers</em>
 </p>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_3.jpg">
+</p>
+<p align="center">
+  <em> Figure 3. Channel and digitized head surface point information</em>
+</p>
+
+
 
 --- 
 
