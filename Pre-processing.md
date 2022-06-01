@@ -183,6 +183,27 @@ Scroll through the data to find a blink: These artifacts are usually very strong
   <em> Figure 13. Finding blinks in the “Original Recording” montage</em>
 </p>
 
+Once you have found a good blink, follow the same pattern searching and artifact removal steps that you did for the EKG artifact. 
+When you are done removing artifact(s), delete the tags that were created during the pattern search by going to Tags > Delete All  
+<b><u>IMPORTANT</b></u>If you define an artifact (i.e., right-click > define artifact topography, check a box, and hit OK) that you end up not wanting to use, it is not enough to uncheck it and move on. Our batch commands that you will use later in the processing pipeline will turn ALL correction vectors on. As such, you must select a random section of data, right-click > define artifact topography, check the box of the artifact you wish to override, then hit cancel. To double check, reopen the artifact window and see if anything is still there. If this is confusing or you are unsure, ask a more senior lab member for help. 
+
+## Paradigm Setup
+Sometimes you will already have a paradigm file designed for your task, and therefore you may not need to edit/create a paradigm but rather open one and apply it to the subject you're actively working on.  
+See the paradigm page on the [BESA Wiki Website](http://wiki.besa.de/index.php?title=BESA_Research_ERP_Processing)
+
+# Edit Paradigm
+* ERP > Edit Paradigm  
+Condition Tab (Figure 14) 
+    This is where you insert conditions for processing. Name your conditions and set necessary parameters. This step is critical, if you are not using a premade paradigm and you are not entirely sure of what you are doing, ask a more senior lab member to help you set these parameters. A mistake here will affect all later processing steps and result in the need to restart the whole processing pipeline. Even when using a premade paradigm file, it is critical that the paradigm is specific to the files that you have. For example, there are many iterations of tasks that the institute has used for years, sometimes edits are made to the task (e.g., the baseline length is changed), if you use an older paradigm that does not account for the edits made to a paradigm, your project will be messed up and you will have to redo it.
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_14.jpg">
+</p>
+<p align="center">
+  <em> Figure 14. Condition Assignment</em>
+</p>
+
+
 
 
 
