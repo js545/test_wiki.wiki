@@ -11,7 +11,7 @@ This portion of the analysis can be done manually for each subject, or it can be
   * NOTE: only the sensors shown on the screen (defined by the montage) will be processed. 
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_1.jpg">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_1.png">
 </p>
 <p align="center">
   <em> Figure 1: Image of Montage Selection</em>
