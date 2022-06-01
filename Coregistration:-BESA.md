@@ -18,7 +18,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.JPG">
 </p>
 <p align="center">
-  <em> Figure 24. Selecting participant folders to run the function on  </em>
+  <em> Figure 1. UPDATE CAPTION</em>
 </p>
 
 * If not automatically opened by BESA Research, open BESA MRI  
