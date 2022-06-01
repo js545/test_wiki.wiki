@@ -59,7 +59,7 @@ Note: If you see .pos or .cot files in a fif file directory or in Figure 4 in th
 Before you start preprocessing, it is important that you scroll entirely through a participant’s data. While doing this, you can take note of the file’s general characteristics such as the gestalt number and type of artifacts (e.g., blinks, EKGs, muscle activity, and movement). If you are unsure or think that there is something wrong with a file (e.g., major artifacts or flatlined channels) <b><u>please ask a more senior lab member for help.</b></u>
 
 ## File Structure
-# Montages
+### Montages
 Each participant’s .fif file contains information about the magnetic field strength observed by all 306 channels (204 gradiometers and 102 magnetometers), with a time resolution of 1000 data points per second (1 kHz). By default, BESA displays all 306 channels along with the other non-MEG channels, this is as known as the “Original Recording” montage.  
 If you want to change which channels you are seeing on the screen, you can edit the montage by going to Edit > Montage… From here you can select and delete channels that you do not want to be included in your new montage. For example, if you delete the 102 channels ending with the number “1”, you will be creating a new montage with only the 204 gradiometers. 
 When creating or switching montages, it is important to realize that no matter which montage BESA is currently showing, all of the recorded channels are present in the data, you just cannot see them currently. However, BESA only performs sensor-level processing on the montage that is selected, so it is important to note which montage is displayed at this step. 
