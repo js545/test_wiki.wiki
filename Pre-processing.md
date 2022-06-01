@@ -193,7 +193,7 @@ See the paradigm page on the [BESA Wiki Website](http://wiki.besa.de/index.php?t
 
 # Edit Paradigm
 * ERP > Edit Paradigm  
-Condition Tab (Figure 14) 
+<b>Condition Tab (Figure 14)</b>
     This is where you insert conditions for processing. Name your conditions and set necessary parameters. This step is critical, if you are not using a premade paradigm and you are not entirely sure of what you are doing, ask a more senior lab member to help you set these parameters. A mistake here will affect all later processing steps and result in the need to restart the whole processing pipeline. Even when using a premade paradigm file, it is critical that the paradigm is specific to the files that you have. For example, there are many iterations of tasks that the institute has used for years, sometimes edits are made to the task (e.g., the baseline length is changed), if you use an older paradigm that does not account for the edits made to a paradigm, your project will be messed up and you will have to redo it.
 
 <p align="center">
@@ -203,6 +203,28 @@ Condition Tab (Figure 14)
   <em> Figure 14. Condition Assignment</em>
 </p>
 
+<b>Triggers</b>
+* When an MEG scan is being recorded, triggers are inserted into the data file to mark the occurrence of events (Figure 15; e.g., changes on the screen, button presses, etc.). 
+* These triggers are useful because they allow us to know when specific events occurred, which is needed to define trials, figure out if a participant correctly performed the task, and calculate reaction time.  
+* In short, without triggers, our data would be useless.
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_15.jpg">
+</p>
+<p align="center">
+  <em> Figure 15. Triggers in the data</em>
+</p>
+
+<b>Epoch Tab</b> (Figure 16)
+* This is where you enter the Averaging Epoch and Baseline Definition parameter values for your task epochs/trials. Once entered, assign to all conditions. This step is critical, if you are not using a premade paradigm and you are not entirely sure of what you are doing, ask a more senior lab member to help you set these parameters. 
+* When a stimulus is presented on the screen in the magnetically-shielded room, there is a delay from when the computer sends the image (denoted by the trigger pulse) till the image is actually presented on the screen. To account for this delay during our analyses, we need to enter the delay into BESA as an epoch parameter. The length of this delay can be physically measured using a photodiode. If you don’t know the delay for a task you are using, <b><u>ask a more senior lab member.</b></u>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_16.jpg">
+</p>
+<p align="center">
+  <em> Figure 16. Epoch Parameters</em>
+</p>
 
 
 
