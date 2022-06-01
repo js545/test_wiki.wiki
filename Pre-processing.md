@@ -333,8 +333,129 @@ After running the function, a GUI will appear asking you to select the files of 
   * The next window asks you what amplitude and gradient deviation thresholds you would like to use for channel exclusion. Since we have not yet seen the channel/trial heatmap, we don’t know what these thresholds should be initially set as.  
 * Therefore, <b><u>leave them as the defaults and press OK. </b></u>
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_25.jpg">
+</p>
+<p align="center">
+  <em> Figure 25. Setting channel deviation cutoff values</em>
+</p> 
 
+Four new windows will then appear: a heatmap for gradient values, a heatmap for amplitude values, and a progress report.  
+The progress report will tell you if any channels are excluded based on the current deviation thresholds that are being used. 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_26.jpg">
+</p>
+<p align="center">
+  <em> Figure 26. Progress report at starting and lowered deviation thresholds</em>
+</p> 
+
+The progress report (Figure 26) tells you if any channels will be excluded using the current deviation threshold for amplitude (red box), gradient (yellow box), or for low signal* (blue box), and it displays all channels that will be excluded using the current deviation thresholds (green box). 
+
+Using the ArtifactScanTool, you cannot change the low signal cutoff, if you have any channels excluded due to low signal, <b><u>ask a more senior lab member for assistance.</b></u>
+
+The heatmaps are what we are going to use to decide if there are any channels that should be excluded based on consistently high amplitude or gradient values throughout many trials. 
+
+First, let's look at the amplitude heatmap by expanding it to full screen. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_27.jpg">
+</p>
+<p align="center">
+  <em> Figure 27. Amplitude channel/trial heatmaps</em>
+</p> 
+
+The amplitude heatmap figure has three panels: (upper) unscaled channel/trial values, (middle) scaled channel/trial values, and (lower) scaled channel/trial values with excluded channels differentially colored. 
+
+To start, the heatmap is too condensed to see individual channels so you will need to zoom in. 
+
+* Hover your mouse over the sensor numbers (red box in Figure 27) and scroll up until the channel/trial individual blocks are squares and then grab the heatmap by clicking and holding, and then “drag it down” to ensure that the channels at the top are the channels with the highest mean (or median) amplitude values. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_28.jpg">
+</p>
+<p align="center">
+  <em> Figure 28. Amplitude channel/trial scaled heatmap – zoomed in</em>
+</p> 
+
+Sometimes the default scaling is not correct and the heatmap is one color (see Figure 28). To fix this, click Edit > Axis Properties > Dropdown arrow in the “COLOR AND STYLING” section > Change the color limits 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_29.jpg">
+</p>
+<p align="center">
+  <em> Figure 29. Editing the heatmap color scale</em>
+</p> 
+
+Tips for changing the color scale: If all the heatmap pixels are blue, decrease the upper color limit number. If all the heatmap pixels are red, increase the upper color limit number. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_30.jpg">
+</p>
+<p align="center">
+  <em> Figure 30. Heatmap with edited scaling</em>
+</p> 
+
+Now that we have edited the heatmap color scale, we can determine if there are any outlier/bad channels based on amplitude values. If a channel is consistently high amplitude across a majority of the trials (i.e., more warm colors), it's likely bad (e.g., trapped flux, near an artifact generating source like a metal dental crown, etc.) and should be removed. While there appears to be no bad channels in Figure 30, check out Figure 31 for an example of a bad channel. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_31.jpg">
+</p>
+<p align="center">
+  <em> Figure 31. Heatmap with outlier channel</em>
+</p> 
+
+After looking for outlier channels in the amplitude heatmap, the same procedure needs to be performed on the gradient heatmap. 
+
+Following the examination of both the amplitude and gradient heatmaps, you will have found no outlier channels, outlier channels in amplitude or gradient, or outlier channels in both. To move forward, we must use the Current Advance window (Figure 32).
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_32.jpg">
+</p>
+<p align="center">
+  <em> Figure 32. Current Advance window</em>
+</p> 
+
+* If you found no bad channels, you can just press OK, otherwise type “rev” to be taken back to step 4 where you can edit the amplitude and gradient deviation thresholds.  
+  * If you found outlier channel(s) in amplitude but not gradient, lower the amplitude threshold only and vice versa. If you found outliers in both amplitude and gradient, lower both of their thresholds. 
+  * Lower the thresholds until the outlier channel(s) are successfully removed.  
+  * Sometimes, determining if a channel is an outlier or not can be difficult, if you are having problems please ask a more senior lab member. 
+
+Now that we are done with bad/outlier channel removal, it is time to move on to outlier trial removal. 
+A window will pop up explaining the next step will pop up. 
+* Press OK. 
+
+The next window (Figure 33A) will ask you if you would like to use automatic or manual trial amplitude and gradient thresholding. Since we have not seen the trial distribution histogram yet, we can’t pick a manual cutoff. 
+
+* Type “auto” and press OK. 
+* Leave the deviation cutoff at “3” and press OK (Figure 33B). 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_33.jpg">
+</p>
+<p align="center">
+  <em> Figure 33. Trial amplitude and gradient deviation cutoffs</em>
+</p> 
+
+Now a new window will open to show you the trial-wise amplitude and gradient distribution histograms with the cutoffs that you chose along with a Progress Report window that will tell you how many trials this participant has in total (Figure 34; red boxes) and how many trials you will have after applying the amplitude and gradient cutoffs (Figure 34; blue boxes). 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_34.jpg">
+</p>
+<p align="center">
+  <em> Figure 34. Trial amplitude and gradient histograms and progress report</em>
+</p> 
+
+Once you see the amplitude and gradient histograms, along with the number of trials that are being removed, you can make a decision about if the deviation cutoff values are correct. Remember, this step is to remove trials that we deem to be artifactual; thus, they should fall far outside of the normal distribution of trials. If you want to revise them, type “rev” in the Trial Advance window (Figure 35), otherwise type “end” and press OK to move on to the final steps. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_35.jpg">
+</p>
+<p align="center">
+  <em> Figure 35. Trial advance window</em>
+</p> 
+
+The final popup window will appear and ask you if you would like to finalize the channel and trial cutoffs. You can either finalize the work that you did or type “res” to start over completely on this participant. 
 
 --- 
 
