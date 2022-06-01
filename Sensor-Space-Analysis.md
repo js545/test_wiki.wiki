@@ -61,7 +61,67 @@ Now that we have walked through the process of computing spectrograms on an indi
 * Process > Batch Scripts 
 See [master_besa_batches UPDATE LINK](http://172.17.4.154/diconlabwiki/master_besa_batches) for a Sensor Space Analysis BESA batch.
 
+## Organize and Process TFC Files
 
+Once the batch process has completed, you should have the files containing the time-frequency transform data (.tfc) for each participant. 
+Note: First, check all of your .tfc files to ensure they all have the same parameters (e.g. number of frequencies). An easy way to check this is by gathering all of them into one folder (see below), and checking that the file size for each .tfc is relatively close (e.g. 7000-8000kb). If one is very different (e.g. 3000 vs. 7000kb), you will likely need to double check the Coherence settings in ERP window, and re-run TFC for the odd files. Here, we will work with all Absolute Power .TFC files.
+
+* Copy all Absolute Power .TFC files from each subject’s directory and place them into one group TFC folder. This will allow you to modify these files easily in matlab. 
+
+See [master_matlab_scripts UPDATE LINK](http://172.17.4.154/diconlabwiki/master_matlab_scripts) for Sensor Space Analysis script *
+
+As a reminder, we removed bad sensors in BESA separately for each participant. Because of this, each participant’s file will may have a different number of sensors. As you will see later on, we run statistics on each sensor across all participants, so if there is a sensor missing in one or more people, our statistical model will not run. In other words, we need the same sensors in all participants in order to run our sensor-level analyses.  
+
+* To do this, run 'sensorspace_remove_stray_channels_TFC.m' in matlab. Select the TFC files for all the participants that you plan to include in this analysis (in the group TFC folder you created in the previous step). This matlab script will go through all of the files, and only retain the sensors that are marked as “good” across all participants. Thus, each participant’s file will have the same sensors. Again, this is necessary so that we can compute valid statistics on the TFC file data across participants. After this script runs, there will be a new .TFC file with the 'genmtg' tag added to the file name for each TFC file in the group TFC folder – these are the files that contain the sensors that were available across the full sample.  
+* Copy all new 'genmtg' .TFC files into a new separate folder. Again, this will make it easier to work with the files in matlab.  
+
+See [master_matlab_scripts UPDATE LINK](http://172.17.4.154/diconlabwiki/master_matlab_scripts) for Sensor Space Analysis script * 
+
+* Next, run the 'sensorspace_TFA_artificialBaseline.m' script in matlab. This will make a TFC file that contains the average amplitude/power during the baseline period across each frequency step in the whole spectrogram with the same temporal resolution as the original TFC file. This information will be used to determine the extent to which the power changes across the trial epoch. 
+
+* Copy all new baseline .TFC files into a new separate folder 
+
+Note: We need to place a .elp file inside of both the folder containing your 'genmtg' TFC files, and the folder containing their respective baseline TFC files. The .elp file contains the location information for all MEG sensors. To get an .elp file: 
+
+* Open any subject file in BESA 
+* Select the montage containing all sensors you want for this analysis: Select Montage > User-Defined 
+* File > Head Surface Points and Sensors > Save Electrode File for Current Montage
+
+### Statistical Comparison of TFC Files
+
+Now let’s statistically compare the active period using our 'genmtg' TFC files against our baseline TFC files.  
+
+* Open BESA Statistics and click “Start New t-Test Project
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_5.png">
+</p>
+<p align="center">
+  <em> Figure 5: Image of BESA Stats Window</em>
+</p>
+
+* Select TFC > ERP/ERF > MEG 
+Note: This will be a two-tailed, paired sample t-test (Figure 6) because for each genmtg file, we have one baseline and one active genmtg file. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_6.png">
+</p>
+<p align="center">
+  <em> Figure 6: Image of BESA Stats Options Panel 1</em>
+</p>
+
+
+* Load all genmtg files under condition 1, and label them (Figure 7) 
+* Load all baseline files under condition 2, and label them (Figure 7) 
+* This will test if the frequency power (contained in the genmtg files) is statistically different from the baseline power (contained in the baseline files). In other words, this tests if the power changes as the result of our task. 
+Note: The .elp file will not show up, BESA only searches for .TFC files, however the .elp will be used by BESA in the background. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_7.png">
+</p>
+<p align="center">
+  <em> Figure 6: Image of BESA Stats TFC files loaded side-by-side</em>
+</p>
 
 
 
