@@ -90,8 +90,8 @@ A good place to start is to turn off the low and high cutoff filters, and set th
   <em> Figure 6. Changing filter settings</em>
 </p>
 
-## Artifact Rejection: Blinks & EKG
-# Methods of Artifact Removal
+# Artifact Rejection: Blinks & EKG
+## Methods of Artifact Removal
 There are several methods for removing the blink and EKG artifacts. Two common methods that you will see in the literature are independent component analysis (ICA) and signal-space projection (SSP). BESA offers three methods for artifact correction: 1) Adaptive, 2) Surrogate, and 3) SSP. 
 To see which method is currently being used for blink and EKG correction, go to * Artifact > Options 
 Note: The default method is Adaptive, if you are a summer scholar, please switch to SSP as this will give you the most options down the road. If you are unsure if you should use Adaptive or switch to SSP, <b><u>discuss the options with others in the lab.</b></u>
@@ -106,7 +106,7 @@ Note: While Adaptive and SSP correction both have their merits, <b><u>DO NOT USE
 
 To read more about the difference between Adaptive and SSP, check out the BESA wiki page on the topic: [Handling Artifacts in BESA](http://wiki.besa.de/index.php?title=Handling_Artifacts_in_BESA). Additionally, SSP is explained clearly and in depth on “MEG – An Introduction to Methods” page 49. 
 
-# SSP-/Adaptive-Based Blink and EKG Rejection 
+## SSP-/Adaptive-Based Blink and EKG Rejection 
 Note: Not all runs will exhibit appreciable blink and/or EKG artifacts. Therefore, application of blink and EKG correction is not required for each file.  
 Both blink and EKG are lower frequency artifacts, as such, it is helpful to set the high cutoff filter to 30 Hz for removing blinks and EKG artifacts. 
 
@@ -117,7 +117,7 @@ Both blink and EKG are lower frequency artifacts, as such, it is helpful to set 
   <em> Figure 8. Finding EKG Artifact with and without filters</em>
 </p>
 
-# EKG Removal 
+## EKG Removal 
 While sometimes the EKG artifact can be found in the “Original Recording” montage, it is more apparent when using a specific virtual sensor montage called “Brain_29_Regions_tww”. 
 * Montage > User Defined > Brain_29_Regions_tww  
 
@@ -187,11 +187,11 @@ Once you have found a good blink, follow the same pattern searching and artifact
 When you are done removing artifact(s), delete the tags that were created during the pattern search by going to Tags > Delete All  
 <b><u>IMPORTANT</b></u>If you define an artifact (i.e., right-click > define artifact topography, check a box, and hit OK) that you end up not wanting to use, it is not enough to uncheck it and move on. Our batch commands that you will use later in the processing pipeline will turn ALL correction vectors on. As such, you must select a random section of data, right-click > define artifact topography, check the box of the artifact you wish to override, then hit cancel. To double check, reopen the artifact window and see if anything is still there. If this is confusing or you are unsure, ask a more senior lab member for help. 
 
-## Paradigm Setup
+# Paradigm Setup
 Sometimes you will already have a paradigm file designed for your task, and therefore you may not need to edit/create a paradigm but rather open one and apply it to the subject you're actively working on.  
 See the paradigm page on the [BESA Wiki Website](http://wiki.besa.de/index.php?title=BESA_Research_ERP_Processing)
 
-# Edit Paradigm
+## Edit Paradigm
 * ERP > Edit Paradigm  
 <b>Condition Tab (Figure 14)</b>
     This is where you insert conditions for processing. Name your conditions and set necessary parameters. This step is critical, if you are not using a premade paradigm and you are not entirely sure of what you are doing, ask a more senior lab member to help you set these parameters. A mistake here will affect all later processing steps and result in the need to restart the whole processing pipeline. Even when using a premade paradigm file, it is critical that the paradigm is specific to the files that you have. For example, there are many iterations of tasks that the institute has used for years, sometimes edits are made to the task (e.g., the baseline length is changed), if you use an older paradigm that does not account for the edits made to a paradigm, your project will be messed up and you will have to redo it.
