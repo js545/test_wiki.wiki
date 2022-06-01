@@ -120,9 +120,53 @@ Note: The .elp file will not show up, BESA only searches for .TFC files, however
   <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_7.png">
 </p>
 <p align="center">
-  <em> Figure 6: Image of BESA Stats TFC files loaded side-by-side</em>
+  <em> Figure 7: Image of BESA Stats TFC files loaded side-by-side</em>
 </p>
 
+* Run Preliminary test. This step computes the uncorrected t-values (between genmtg and baseline) for each data point in the TFC files (time, frequency, and sensor). 
+* The preliminary test computes the statistically significant clusters prior to correction for multiple comparisons. We then set our options for permutation testing, which is one of the many ways we can control for the number of statistical tests we are running. The options commonly used for this stage of statistical testing are as follows (Figure 8) - number of permutations (10,000), alpha threshold (we initially use a more liberal threshold (alpha = 0.05) at the sensor level and adjust as needed), and distance threshold (4 cm) which allows for neighboring data to be considered as the same cluster. These options specify how we want to  compute a permuted significance threshold. In short, a permuted significance threshold is calculated by randomly shuffling the data and then calculating the corresponding t-value *10,000* times to create a distribution of t-values. We then use this distribution as our threshold for significance in the actual data. Then, the top and bottom 2.5% cut-offs serve as the positive and negative values at which a t-value is significant (thus p<.05).   
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_8.png">
+</p>
+<p align="center">
+  <em> Figure 8: Image of BESA Stats Preliminary Test Result. For each sensor shown on the head montage, there is a difference (shown in the two plots at the bottom) across each time and frequency point.</em>
+</p>
+
+* Click Next and Run Statistics 
+
+Note: Significant sensor tests will appear in the results list on the right panel (Figure 9), and will be marked with a bold, colored star, and sorted by significance. TFC spectrogram values are in the following units: 1) Absolute Amplitude = 10pT/(cm*Hz). 2) Absolute Power = (10pT/(cm*Hz))2, 3) Relative Amplitude AND Power = %. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_9.png">
+</p>
+<p align="center">
+  <em> Figure 9: Image of BESA Stats Test Result. For each sensor shown on the head montage, there is a t-value representing the difference across each time and frequency point.</em>
+</p>
+
+### Determining Time-Frequency Bins
+
+* <b><u><i>This is a critical step in the data processing pipeline and it is recommended that you consult with your mentor and senior MEG scientists.</b></u></i> A misstep here will cost you lots of time. First, identify the significant time frequency responses (see above). Second, visually examine spectrograms showing this response to determine the precise bins of interest for later processing (i.e. beamforming windows of interest). Briefly, examine sensors in locations where you would expect a significant time-frequency response based on the experimental design and your variables of interest. For example, in a visual paradigm one would expect robust responses in the visual occipital cortices, while in a motor paradigm one would expect major responses in the precentral gyrus area (Figures 10-11). That said, note that the bins identified as significant will inform you on other responses of interest, especially those in association (e.g., prefrontal) cortices. You should click around to multiple sensors to give the best idea of when your significant time-frequency bins start and stop. 
+
+* Use the Current Frequency and Current Latency navigation controls in the right bottom corner panel to move the crosshair around the spectrogram (Figure 11). 
+
+Note: Write down where you want each window to start and stop in the time and frequency domains. This should be done for each time-frequency component of interest.  
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_10.png">
+</p>
+<p align="center">
+  <em> Figure 10: Image of BESA Stats Spectrogram displays</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_11.png">
+</p>
+<p align="center">
+  <em> Figure 11: Image of BESA Stats TFC Window of Interest</em>
+</p>
+
+Note: You can better play with spectrogram color scheme by changing the display from difference to t-values 
 
 
 
