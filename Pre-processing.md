@@ -295,9 +295,44 @@ Note: Once you have a paradigm file that is correct for a specific study/task, y
 | Amplitude Threshold  | 1400 | 1350 | 1300 | 1250 | 1200 | 1150 | 1100 | 1050 | 1000 |
 | Accepted Trial Count | 120 | 119 | 117 | 116 | 100 | 80 | 40 | 35 | 20 |
 
+* Based on the above table, you would want to choose an amplitude before you start losing large chunks of trials (e.g., 1250). 
+* See Figure 23 below for a visualization of the amplitude and gradient distributions for a MEG run: 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_22.jpg">
+</p>
+<p align="center">
+  <em> Figure 22. Bad Trial Exclusion</em>
+</p> 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_23.jpg">
+</p>
+<p align="center">
+  <em> Figure 23. Amplitude and Gradient Histograms – From ArtifactScanTool</em>
+</p> 
+
+## Semi-automatically
+
+The matlab function "ArtifactScanTool" is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
+To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure 19). 
+After running the function, a GUI will appear asking you to select the files of interest.  
+* Select the parent folders (i.e., the folders that contain the subjects’ .fif files) for all participants that you would like to process using the function. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_24.jpg">
+</p>
+<p align="center">
+  <em> Figure 24. Selecting participant folders to run the function on</em>
+</p> 
  
+*  You will then be asked which sensors you would like the function to work with; select GRADs (i.e., gradiometers). 
+  * A window will then appear to explain the different methods that you can use to sort and remove channels/trials, mean and median. The default method is mean which will sort channels/trials by mean amplitude or gradient values and exclude channels/trials by standard deviation from the mean. The other method is median which will sort channels/trials by median amplitude or gradient values exclude channels/trials by median absolute deviation (aka MAD). 
+* Press OK.
+* Select MEAN. 
+  * The next window asks you what amplitude and gradient deviation thresholds you would like to use for channel exclusion. Since we have not yet seen the channel/trial heatmap, we don’t know what these thresholds should be initially set as.  
+* Therefore, <b><u>leave them as the defaults and press OK. </b></u>
+
 
 
 
