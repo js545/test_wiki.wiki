@@ -291,7 +291,7 @@ Note: Once you have a paradigm file that is correct for a specific study/task, y
 * Imagine that you decrease the amplitude threshold by increments of 50 and the remaining accepted trial count changes as is shown in the following table: 
 
 | Variable | | | | | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amplitude Threshold  | 1400 | 1350 | 1300 | 1250 | 1200 | 1150 | 1100 | 1050 | 1000 |
 | Accepted Trial Count | 120 | 119 | 117 | 116 | 100 | 80 | 40 | 35 | 20 |
 
