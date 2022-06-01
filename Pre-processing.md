@@ -290,7 +290,7 @@ Note: Once you have a paradigm file that is correct for a specific study/task, y
 * You will work on Amplitude and Gradient independently by having only one or the other selected (see Figure 22). Titrate the values and watch as accepted trial counts change. Imagine titrating to the left and right along a continuum of trials sorted by amplitude, where a majority of trials are under the curve of normal values, and outlier trials are off to the right tail of higher values. You want your amplitude and gradient values to be near the end of the curve/start of the tail.  
 * Imagine that you decrease the amplitude threshold by increments of 50 and the remaining accepted trial count changes as is shown in the following table: 
 
-| Variable | | | | | | | | | | | | | |
+| Variable | | | | | | | | | |
 | --- | --- |
 | Amplitude Threshold  | 1400 | 1350 | 1300 | 1250 | 1200 | 1150 | 1100 | 1050 | 1000 |
 | Accepted Trial Count | 120 | 119 | 117 | 116 | 100 | 80 | 40 | 35 | 20 |
