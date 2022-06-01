@@ -226,9 +226,78 @@ See the paradigm page on the [BESA Wiki Website](http://wiki.besa.de/index.php?t
   <em> Figure 16. Epoch Parameters</em>
 </p>
 
+<b>Artifact Tab</b> (Figure 17) 
+* Set the MAG (Magnetometer) Amplitude and Gradient threshold values to "99999", set the Low Sig value to 64.  
+* Note: If you lose trials for having too low of a signal, ask a senior lab member for assistance. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_17.jpg">
+</p>
+<p align="center">
+  <em> Figure 17. Artifact Parameters</em>
+</p>
+
+<b>Coherence Tab</b> (Figure 18) 
+* This is where you set the time-frequency sampling rate for data analyses, as well as low and high cutoff frequencies for the time-frequency analysis. The time-frequency sampling rate may vary depending on if you need better/worse resolution during analyses in time vs. frequency space.  
+* The lower bound of the frequency range is restricted based on the time-frequency resolution (e.g. 2Hz/25ms à 4Hz lower bound; 1Hz/50ms à 2Hz lower bound). 
+* There are a variety of reasons that you may want to use one time-frequency resolution vs. another. If, however, you are not entirely sure which time-frequency resolution is best for the task and goals of your current project, <b><u>discuss your options with a more senior lab member.</b></u> 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_18.jpg">
+</p>
+<p align="center">
+  <em> Figure 18. Coherence Parameters</em>
+</p>
+
+Note: Once you have a paradigm file that is correct for a specific study/task, you can save it and apply it for all other participant files (Figure 19). Additionally, the code “aux_update_coherence_settings” allows you to change the Coherence Tab settings for many files at once. We will touch on that later. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_19.jpg">
+</p>
+<p align="center">
+  <em> Figure 19. Saving and Loading Paradigm File</em>
+</p>
+
+# Artifact Rejection
+## Manually
+
+<b>Artifact Tab</b> (Figure 20) 
+* Click Start Scan  
+  * Note: Artifact scanning can take time, depending on the file type, sampling rate of the file, number of conditions defined, length of epoch, and amount of data.  
+  * This step can be run in batch for all files in a project once you have removed the blink and/or cardiac artifacts per file.  We will discuss batch processing more later. For now, it is good to understand the process for a single file. 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_20.jpg">
+</p>
+<p align="center">
+  <em> Figure 20. Artifact Scan. Heatmap: Horizontal rows are channels, vertical columns are trials</em>
+</p> 
+
+* Identify Bad Channels: Right click on the row/channel > Change Channel Status > Bad (Figure 21) 
+  * If a channel is consistently high amplitude across a majority of the trials (i.e., more warm colors), it's likely bad (e.g., trapped flux, near an artifact generating source like a metal dental crown, etc.) and should be removed. Make sure to record the channel you removed, and how many channels that were removed for each scan. If you are confused at this step, <b><u>ask a more senior lab member for help.</b></u> 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_21.jpg">
+</p>
+<p align="center">
+  <em> Figure 21. Bad Channel Exclusion</em>
+</p> 
+
+* Identify Trial Amplitude and Gradient Cutoff Thresholds  
+  * Each trial and channel pair is assigned values for both amplitude and gradient. 
+    * Amplitude = Max amplitude on a given trial in a given sensor. 
+    * Gradient = Max slope of the change in amplitude on a given trial in a given sensor.  
+* You will work on Amplitude and Gradient independently by having only one or the other selected (see Figure 22). Titrate the values and watch as accepted trial counts change. Imagine titrating to the left and right along a continuum of trials sorted by amplitude, where a majority of trials are under the curve of normal values, and outlier trials are off to the right tail of higher values. You want your amplitude and gradient values to be near the end of the curve/start of the tail.  
+* Imagine that you decrease the amplitude threshold by increments of 50 and the remaining accepted trial count changes as is shown in the following table: 
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
+ 
 
 
 
