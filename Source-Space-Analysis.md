@@ -21,7 +21,17 @@ Computing a TFC:
 * ERP > Edit Paradigm > Coherence > Select Target Condition > Start Time-Frequency Analysis (Figure 1) 
 * Make sure frequency, time sampling, and low/high frequency cutoffs are correct (under settings box & coherence tab; Figure 1).
 
-FIGURE 1
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_1.png">
+</p>
+<p align="center">
+  <em> Figure 1. Image of BESA start TFC</em>
+</p>
+
+* After the process completes, a 2D plot of all the spectrograms will appear on the screen.  In these plots, time is on x-axis and frequency is on the y-axis. Blue represents a decrease in power (or amplitude) relative to the baseline, while red reflects an increase relative to baseline (Figure 2). 
+
+
+
 
 
 
