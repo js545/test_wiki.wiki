@@ -10,7 +10,7 @@ Note: BESA maintains directory links in many places. Moving a primary file will 
 ## Understanding Your Data
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_1.jpg">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/preprocessing_1.tif">
 </p>
 <p align="center">
   <em> Figure 1. BESA Window Overview</em>
