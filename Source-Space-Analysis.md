@@ -51,7 +51,14 @@ Before you can beamform, you must compute a TFC (yes, again).
   <img src="https://github.com/js545/test_wiki/blob/main/images/source_5.png">
 </p>
 <p align="center">
-  <em> Figure 5. Image of BESA running the beamformer. The buttons in the toolbar can be used to locate the cluster of voxels containing the highest power/amplitude, and the scale buttons can be used to increase or decrease the signal intensity.</em>
+  <em> Figure 5. Ensure to the “Grd” button on the main BESA Research page before you begin to beamform</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_6.png">
+</p>
+<p align="center">
+  <em> Figure 6. Image of BESA running the beamformer. The buttons in the toolbar can be used to locate the cluster of voxels containing the highest power/amplitude, and the scale buttons can be used to increase or decrease the signal intensity.</em>
 </p>
 
 ### Converting to NII file type
@@ -86,10 +93,10 @@ To approximate the thresholding in VMPs to NIIs, the previously mentioned outlie
   * Note: For working with BESA images, we will load the lab’s MNI_SAG_TAL.nii (whole brain and skull) or the lab’s MNI_SAG_TAL_skullstripped.nii (whole brain only)
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/source_6.png">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_7.png">
 </p>
 <p align="center">
-  <em> Figure 6. Neuroelf - Neuroelf open with the MNI_SAG_TAL_skullstripped.nii whole brain image loaded.</em>
+  <em> Figure 7. Neuroelf - Neuroelf open with the MNI_SAG_TAL_skullstripped.nii whole brain image loaded.</em>
 </p>
 
 <u>Loading a functional map</u> (Fig. 7)
