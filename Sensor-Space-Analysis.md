@@ -59,7 +59,7 @@ Now that we have walked through the process of computing spectrograms on an indi
 * Prior to running the time-frequency analysis, make sure that “update_coherence” script is run, AND check that coherence settings are uniform across participants. If the analysis does not finish running through all participants, or if there is an error during analysis, you should rerun the “update_coherence” script on your sample.   
 * Open BESA 
 * Process > Batch Scripts 
-See [master_besa_batches UPDATE LINK](http://172.17.4.154/diconlabwiki/master_besa_batches) for a Sensor Space Analysis BESA batch.
+See [master_besa_batches](https://github.com/js545/test_wiki/blob/main/sensor-space-analysis#batch) for a Sensor Space Analysis BESA batch.
 
 ## Organize and Process TFC Files
 
