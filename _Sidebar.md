@@ -30,7 +30,7 @@
 [Understanding Your Data]: https://github.com/js545/test_wiki/wiki/Pre-processing#understanding-your-data
 [Loading Data]: https://github.com/js545/test_wiki/wiki/Pre-processing#loading-data
 [File Structure]: https://github.com/js545/test_wiki/wiki/Pre-processing#file-structure
-[Bad/Miscellaneous Channel Exclusion]: https://github.com/js545/test_wiki/wiki/Pre-processing#bad/miscellaneous-channel-exclusion
+[Bad/Miscellaneous Channel Exclusion]: https://github.com/js545/test_wiki/wiki/Pre-processing#badmiscellaneous-channel-exclusion
 [Filtering]: https://github.com/js545/test_wiki/wiki/Pre-processing#Filtering
 [Artifact Rejection: Blinks & EKG]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection-blinks--ekg
 [Eye-Blink Removal]: https://github.com/js545/test_wiki/wiki/Pre-processing#eye-blink-removal
