@@ -1,7 +1,7 @@
 ## Step 1 Source Estimation via Beamforming  
 
-1. Source space analysis allows us to bring the data from sensor space to source space (i.e., brain space). One way that we do that is by beamforming*, which enables one to image the neural origin of neuromagnetic fields detected at the sensor level. There are a collection of different source imaging techniques; we mostly use a beamforming approach in our analyses. This process will output source maps (.dat, .vmp) of activity for further processing.
-* Some of you may be aware of the so-called electromagnetic inverse problem, which basically captures the fact there are an infinite number of source activity patterns that could possibly generate the  same sensor-level responses. Beamforming approaches the problem slightly differently by taking more of a brute force approach. Essentially, it uses a collection of spatial filters to estimate the neural source of neuromagnetic activity at each source element. For each voxel in the brain, it applies weights per sensor to produce an amplitude value. Each voxel is computed independently and ultimately this produces a three-dimensional spatial distribution of the power of the neuronal sources, which can then be overlaid onto a structural image of the subject’s brain.
+* Source space analysis allows us to bring the data from sensor space to source space (i.e., brain space). One way that we do that is by beamforming*, which enables one to image the neural origin of neuromagnetic fields detected at the sensor level. There are a collection of different source imaging techniques; we mostly use a beamforming approach in our analyses. This process will output source maps (.dat, .vmp) of activity for further processing.
+  * Some of you may be aware of the so-called electromagnetic inverse problem, which basically captures the fact there are an infinite number of source activity patterns that could possibly generate the  same sensor-level responses. Beamforming approaches the problem slightly differently by taking more of a brute force approach. Essentially, it uses a collection of spatial filters to estimate the neural source of neuromagnetic activity at each source element. For each voxel in the brain, it applies weights per sensor to produce an amplitude value. Each voxel is computed independently and ultimately this produces a three-dimensional spatial distribution of the power of the neuronal sources, which can then be overlaid onto a structural image of the subject’s brain.
 
 Before you can beamform, you must compute a TFC (yes, again).
 
@@ -59,10 +59,10 @@ In order to visualize these maps in our current software, .dat files derived fro
 
 ## Step 2 – Whole Brain Analysis
 
-2a. Visualization with NeuroElf 
+<u>2a. Visualization with NeuroElf </u>
 NeuroElf is a visualization software at its core. It allows you to load volume images (structural scans, functional maps) to visualize neural response patterns, visualize beamforming results for individual neural outliers, overlay them (assuming they're registered in the same space), and apply statistical thresholding on functional maps.
 
-2b. Statistics with NII (short for nifti) or VMP Wizard
+<u>2b. Statistics with NII (short for nifti) or VMP Wizard</u>
 NII Wizard (short for Nifti-Wizard) or VMP Wizard allows us to statistically compare and visualize our functional image maps (whole brain images) that result from beamforming (or other processing schemes resulting in whole brain functional maps). If you have saved your beamforming files as .vmp files, the native space at which the functional data is represented is 1 x 1 x 1 mm, although note that the data is over-sampled and the true precision is coarser than 1 x 1 x 1 mm. If you have saved your beamforming files as .dat, the native space at which the data was computed is at a resolution of 4 x 4 x 4 mm. Files saved as .dat will need to be converted to .nii files. If you are working with .vmp files you will be using VMP Wizard; if you are working with .nii files you will be using NII Wizard. NII Wizard functions are described below; since the package is a derivative of VMP Wizard, much of the same information holds for both interfaces. If you run into trouble with any of these steps, please ask for help! 
 
 ### 2a. Visualization with NeuroElf
