@@ -1,13 +1,11 @@
-## Overview
+## Step 1 Source Estimation via Beamforming  
 
-### Step 1 Source Estimation via Beamforming  
-
-Source space analysis allows us to bring the data from sensor space to source space (i.e., brain space). One way that we do that is by beamforming*, which enables one to image the neural origin of neuromagnetic fields detected at the sensor level. There are a collection of different source imaging techniques; we mostly use a beamforming approach in our analyses. This process will output source maps (.dat, .vmp) of activity for further processing.
+1. Source space analysis allows us to bring the data from sensor space to source space (i.e., brain space). One way that we do that is by beamforming*, which enables one to image the neural origin of neuromagnetic fields detected at the sensor level. There are a collection of different source imaging techniques; we mostly use a beamforming approach in our analyses. This process will output source maps (.dat, .vmp) of activity for further processing.
 * Some of you may be aware of the so-called electromagnetic inverse problem, which basically captures the fact there are an infinite number of source activity patterns that could possibly generate the  same sensor-level responses. Beamforming approaches the problem slightly differently by taking more of a brute force approach. Essentially, it uses a collection of spatial filters to estimate the neural source of neuromagnetic activity at each source element. For each voxel in the brain, it applies weights per sensor to produce an amplitude value. Each voxel is computed independently and ultimately this produces a three-dimensional spatial distribution of the power of the neuronal sources, which can then be overlaid onto a structural image of the subject’s brain.
 
 Before you can beamform, you must compute a TFC (yes, again).
 
-Computing a TFC:
+### Computing a TFC:
 * ERP > Edit Paradigm > Coherence > Select Target Condition > Start Time-Frequency Analysis (Figure 1) 
 * Make sure frequency, time sampling, and low/high frequency cutoffs are correct (under settings box & coherence tab; Figure 1).
 
@@ -49,10 +47,50 @@ Computing a TFC:
   * <b><i>Note: The length of the target window in milliseconds must be equal to the baseline length and visa-versa.</b></i>
   * <b><i>Note: When beamforming by hand, select gradiometers in the main page after the TFC loads. </b></i>
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_5.png">
+</p>
+<p align="center">
+  <em> Figure 5. Image of BESA running the beamformer. The buttons in the toolbar can be used to locate the cluster of voxels containing the highest power/amplitude, and the scale buttons can be used to increase or decrease the signal intensity.</em>
+</p>
 
+### Converting to NII file type
+In order to visualize these maps in our current software, .dat files derived from BESA must first be transformed into .nii files using the sourcespace_wholebrain_convert_DAT2NII   (hyperlink here) function in Matlab.
 
+## Step 2 – Whole Brain Analysis
 
+2a. Visualization with NeuroElf 
+NeuroElf is a visualization software at its core. It allows you to load volume images (structural scans, functional maps) to visualize neural response patterns, visualize beamforming results for individual neural outliers, overlay them (assuming they're registered in the same space), and apply statistical thresholding on functional maps.
 
+2b. Statistics with NII (short for nifti) or VMP Wizard
+NII Wizard (short for Nifti-Wizard) or VMP Wizard allows us to statistically compare and visualize our functional image maps (whole brain images) that result from beamforming (or other processing schemes resulting in whole brain functional maps). If you have saved your beamforming files as .vmp files, the native space at which the functional data is represented is 1 x 1 x 1 mm, although note that the data is over-sampled and the true precision is coarser than 1 x 1 x 1 mm. If you have saved your beamforming files as .dat, the native space at which the data was computed is at a resolution of 4 x 4 x 4 mm. Files saved as .dat will need to be converted to .nii files. If you are working with .vmp files you will be using VMP Wizard; if you are working with .nii files you will be using NII Wizard. NII Wizard functions are described below; since the package is a derivative of VMP Wizard, much of the same information holds for both interfaces. If you run into trouble with any of these steps, please ask for help! 
+
+### 2a. Visualization with NeuroElf
+
+Before performing statistical analysis on your source images, you will need to examine the beamformer images for potential outliers. Combing for outliers is difficult to get the hand of, so please <b><i>ask for help while you’re learning</b></i>. Neural outliers can be visualized using neuroelf and/or the Nifti Outlier Review (sourcespace_wholebrain_nifti_outlier_review, hyperlink here) tool in Matlab. 
+
+Because of the computation involved in beamforming, it is important to note that every voxel in the brain in every map has a value. Thus, thresholding these maps can drastically change what the visualization looks like, especially important to note for NII file types since they open to a standard threshold (i.e., 3 to 8). VMPs on the other hand, open up thresholded, which helps you get a feel for the range of values (and high points) in your images. 
+
+To approximate the thresholding in VMPs to NIIs, the previously mentioned outlier review tool has quartile columns in the text output that approximate those native cutoff values (columns 3 and 4). When looking for outliers, you are trying to exclude artifactual data. We exclude beamformer images that have  high values (a general rule of thumb for most tasks is to at least look over images with high threshold cutoffs of 100 or more by default) and by the signal distribution. Generally, we expect the distribution of peaks throughout the image to look Gaussian (normally distributed), with a peak and some fall off in all directions from that peak. When the distribution looks like striping (Fig. 9) or alternating red/blue in non-Gaussian stripes, or other non-physiological activity is apparent, we may exclude these images. 
+
+<b><i><u>This process is decidedly a learned one, you must get experience in identifying these images with others before you are easily able to identify them on your own. Ask for help with this process, it takes a lot of practice to make these determinations.</b></i></u>
+
+<u>Instructions for visualization</u>
+* Open Matlab
+* Enter “neuroelf” (Fig. 6)
+
+<u>Loading a Slicing Object // Structural MRI Scan</u> (Fig. 6)
+* File > Open > Select an appropriate MRI scan
+  * Note: The brain image you use will depend on what space your functional data is registered to. Data processed in BESA is by default in Talairach space. The default scan loaded into Neuroelf is a collin** brain registered to MNI space.
+    * Click the red X next to the collin** brain filename to remove it
+  * Note: For working with BESA images, we will load the lab’s MNI_SAG_TAL.nii (whole brain and skull) or the lab’s MNI_SAG_TAL_skullstripped.nii (whole brain only)
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_6.png">
+</p>
+<p align="center">
+  <em> Figure 6. Neuroelf - Neuroelf open with the MNI_SAG_TAL_skullstripped.nii whole brain image loaded.</em>
+</p>
 
 
 
