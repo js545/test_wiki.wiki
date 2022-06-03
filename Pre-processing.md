@@ -293,15 +293,7 @@ Note: Once you have a paradigm file that is correct for a specific study/task, y
   * Each trial and channel pair is assigned values for both amplitude and gradient. 
     * Amplitude = Max amplitude on a given trial in a given sensor. 
     * Gradient = Max slope of the change in amplitude on a given trial in a given sensor.  
-* You will work on Amplitude and Gradient independently by having only one or the other selected (see Figure 22). Titrate the values and watch as accepted trial counts change. Imagine titrating to the left and right along a continuum of trials sorted by amplitude, where a majority of trials are under the curve of normal values, and outlier trials are off to the right tail of higher values. You want your amplitude and gradient values to be near the end of the curve/start of the tail.  
-* Imagine that you decrease the amplitude threshold by increments of 50 and the remaining accepted trial count changes as is shown in the following table: 
 
-| Variable | | | | | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Amplitude Threshold  | 1400 | 1350 | 1300 | 1250 | 1200 | 1150 | 1100 | 1050 | 1000 |
-| Accepted Trial Count | 120 | 119 | 117 | 116 | 100 | 80 | 40 | 35 | 20 |
-
-* Based on the above table, you would want to choose an amplitude before you start losing large chunks of trials (e.g., 1250). 
 * See Figure 23 below for a visualization of the amplitude and gradient distributions for a MEG run: 
 
 <p align="center">
@@ -317,8 +309,6 @@ Note: Once you have a paradigm file that is correct for a specific study/task, y
 <p align="center">
   <em> Figure 23. Amplitude and Gradient Histograms – From ArtifactScanTool</em>
 </p> 
-
-### Semi-automatically
 
 The matlab function "ArtifactScanTool" is a function that allows you to perform channel/trial rejection in a more intuitive and automated manner. The function works by using participant .pdg (i.e., paradigm) files for participants that have already had an artifact scan performed.  
 To open the function, open matlab and type ArtifactScanTool("ConditionName"), where ConditionName is the name of the condition of interest that you specified in the condition tab (see Figure 19). 
