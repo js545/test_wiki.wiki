@@ -107,10 +107,10 @@ To approximate the thresholding in VMPs to NIIs, the previously mentioned outlie
 * Neuroelf’s default is visualization of statistical source maps, so when loading any files it will ask you to set the statistical parameters (type of statistical test and degrees of freedom). Individual participants’ source images are pseudo-t maps, as they are maps of one-sample t-tests, per voxel, comparing neural activity during the active period of a trial to the neural activity during the baseline period of a trial. They are “pseudo-t” and not “t” because trials are treated as participants in the calculation, as well as other slight differences. Thus, the values should be understood as mapping amplitude differences between active and baseline periods.
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/source_7.png">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_8.png">
 </p>
 <p align="center">
-  <em> Figure 7. Neuroelf - Neuroelf open with source map image loaded.</em>
+  <em> Figure 8. Neuroelf - Neuroelf open with source map image loaded.</em>
 </p>
 
 * Thresholds: Setting the threshold is a way to mask out activity values below the lower bound. Any activity value above the upper bound will become the same color (Fig. 8).
@@ -118,19 +118,19 @@ To approximate the thresholding in VMPs to NIIs, the previously mentioned outlie
   * Once this is done, Neuroelf will compute the activity value relating to that statistical map (I.e., t-value, correlation-value, F-value, etc), significant at the designated p-value. Then, you can adjust your thresholds accordingly to mask out the statistical values below your lowest threshold.
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/source_8.png">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_9.png">
 </p>
 <p align="center">
-  <em> Figure 8. Neuroelf - Thresholds</em>
+  <em> Figure 9. Neuroelf - Thresholds</em>
 </p>
 
 <i> Determining Outliers </u>
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/source_9.png">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_10.png">
 </p>
 <p align="center">
-  <em> Figure 9. Outlier visualization with Neuroelf</em>
+  <em> Figure 10. Outlier visualization with Neuroelf</em>
 </p>
 
 ### Statistics with NII (short for nifti) or VMP Wizard
@@ -139,17 +139,110 @@ Open the software
   * NII Wizard (Fig. 10) is an in-house statistical software (care of Dr. Alex Wiesman, previous doctoral student in DICoN lab) that allows us to do basic voxel-wise statistics on our NII files. To do these basic transformations and statistics, .dat files (derived from BESA) must first be transformed into .nii files using the sourcespace_wholebrain_convert_DAT2NII (hyperlink here) function. We will be using this statistical package jointly with a free, open-source visualization software called <i>neuroelf</i>
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/source_10.png">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_11.png">
 </p>
 <p align="center">
-  <em> Figure 10. NII Wizard</em>
+  <em> Figure 11. NII Wizard</em>
 </p>
 
+* If you are working with .vmp files, then you will use VMP Wizard. 
+  * In Matlab, enter: VMP_Wizard 
+  * The following instructions and explanations will apply to VMP Wizard, just note that instead of using .nii files, you will be working with .vmp files. 
 
+The Buttons! 
+* To load in files: “Add NIIs” (Fig. 11) 
+  * Pop-up prompt to multiselect nii files to add to the window 
+    * All files will be loaded to the “G1 Name” column. To move these files for stats,etc., highlight these files, then using the left/right arrows next to the columns to move them to neighboring columns accordingly 
+    * To load a single nii file, must use the “Add Single NII” button or the program will error out 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_12.png">
+</p>
+<p align="center">
+  <em> Figure 12. NII Wizard – Add NIIs</em>
+</p>
 
+* To remove files from the interface: “Delete NIIs” (Fig. 12) 
+  * This will always remove highlighted files from “G1 Name” column ONLY, so if you would like to delete all of your files, you must move all files to the “G1 Name” column, and highlight them, before clicking “Delete NIIs” 
+  * Sometimes buggy (ex/ if you don’t delete the last file in the “G1 Name” column—will make the “G1 Name” column disappear), just close and reopen NII Wizard and reload files to continue. 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_13.png">
+</p>
+<p align="center">
+  <em> Figure 13. NII Wizard – Delete NIIs</em>
+</p>
 
+* Working within the interface: “Move Up”/”Move Down”, “Rename NII”, “Save NII” (Fig. 13) 
+  * The functionality of each button depends on which files you have highlighted (only does any chosen operation on selected files). 
+  * “Move Up”/”Move Down” will reorder the files (but only the highlighted file(s) in the “G1 Name” column) 
+    * This button is important for things like paired t-tests, where files need to be specified in order across the “G1 Name” and “G2 Name” columns. 
+  * “Rename NII” will allow you to rename the highlighted file in the “G1 Name” column (not super useful since you will not change the original file name outside of the program, but it is available to make things short-hand in the interface if needed/desired) 
+  * “Save NII” will save a list of NII files 
+    * This may not be as necessary early in your processing, as you are able to multi-select and load NII directly into neuroelf (visualization software) without making a list, but this function can be helpful for statistically organizing output, or combining a list of files from many different folders. 
+      * E.g. if you are working with a large set of files, but would like to group files into sub-sets for further statistical analysis, this can be used to quickly load in these smaller groups of files. 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_14.png">
+</p>
+<p align="center">
+  <em> Figure 14. Move Up, Move Down, Rename NII, Save NII</em>
+</p>
 
+* Averaging files: “Average” (Fig. 14) 
+  * “Average” will make a single NII file that represents the voxel-by-voxel average of all the files included 
+  * Again, this only works on the highlighted files in the “G1 Name” column 
+  * This will prompt a save box to save the newly averaged NII file, so name it well! 
 
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_15.png">
+</p>
+<p align="center">
+  <em> Figure 15. Average Files</em>
+</p>
+
+* Other averaging/transformation functions: “Ind Avg”, “Avg G1-G2", “Ind Subtract” (Fig. 15) 
+  * “Ind Avg” averages multiple NII files per person across the G columns (must be lined up appropriately and all columns files highlighted) 
+    * Useful for multiple time bins (ex/ encoding/maintenance in WM) 
+      * For example, if each participant has multiple source image files (I.e., three source image files, corresponding to 0 – 400ms, 400 – 800 ms, and 900 – 1200 ms) you can average across all of them to look at each participant's average neural activity across the entire time course (I.e., 0 – 1200 ms). 
+    * This will prompt you to save the average of the files within a folder, and the default file name will save with the G1 files’ name with an appended “_IndAvg” at the end. 
+  * Similarly “Ind Subtract” subtracts multiple NII files per person across columns G1 and G2 (must be lined up appropriately and each columns files highlighted) 
+    * Useful for condition differences (I.e., “Flanker effect” maps computing the difference in neural activity exhibited during Incongruent conditions vs congruent conditions) 
+    * Will prompt for save folder and save with the G1 files’ names with an appended “_IndSub” 
+    * “AvgG1-G2” button similarly does the subtraction, then averages across those newly made files! 
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_16.png">
+</p>
+<p align="center">
+  <em> Figure 16. Individual average, Average G1-G2, Individual subtract</em>
+</p>
+
+Statistics! 
+* ANOVA (Fig. 16) 
+  * One-way or between-subjects ONLY! (e.g., HAND vs HIV vs Controlvs Control), no option for within-subjects 
+  * Files must be highlighted in all columns  
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_17.png">
+</p>
+<p align="center">
+  <em> Figure 17. ANOVA</em>
+</p>
+
+* Correlation (Pearson) 
+  * Many options:  
+    * You can conduct a correlation with a vector/column of values  
+      * Age 
+      * Neuropsychological assessments scores 
+    * With or without a covariate  
+      * Controlling for a value per person - correlating oscillatory activity with neuropsych scores, controlling for age 
+    * Whole brain covariate  
+      * This is a special case, used for DICS maps to control for amplitude per voxel 
+  * The correlation will only run on highlighted files in G1 column 
+* Fisher’s Z 
+  * This function compares groups of correlation maps 
+    * You will load your first correlation map into the “G1 Name” column, and you will load your second correlation map into the “G2 Name” column (just by loading both into the G1 Name column and moving one correlation map into the G2 column) 
+    * This runs on a single correlation map per column (G1 and G2 only), so both must be highlighted 
+    * You will need to know how many participants are in each group in order to calculate this)  
+  * Saves a single map (NII) of Fisher’s Z values per voxel. 
