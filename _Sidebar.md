@@ -3,6 +3,7 @@
 * [Coregistration][Coregistration]
   * [Considerations][Considerations]
   * [Coregistration Steps][Coreg Steps]
+  * [Troubleshooting][Troubleshooting
 * [Preprocessing][Preprocessing]
   * [Overview][Overview]
   * [Semi-automatically][Semi-auto]
