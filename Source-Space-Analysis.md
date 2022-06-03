@@ -1,5 +1,3 @@
-# NEED TO REORDER FIGURES - Abe will send email
-
 ## Step 1 Source Estimation via Beamforming  
 
 * Source space analysis allows us to bring the data from sensor space to source space (i.e., brain space). One way that we do that is by beamforming*, which enables one to image the neural origin of neuromagnetic fields detected at the sensor level. There are a collection of different source imaging techniques; we mostly use a beamforming approach in our analyses. This process will output source maps (.dat, .vmp) of activity for further processing.
