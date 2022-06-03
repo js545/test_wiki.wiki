@@ -14,12 +14,13 @@
   * [Eye-Blink Removal][Eye-Blink Removal]
   * [Paradigm Setup][Paradigm Setup]
   * [Artifact Rejection][Artifact Rejection]
-
 * [Sensor Space Analysis][Sensor Space]
   * [Overview][SS Overview]
   * [Time Frequency Analysis][SS TFA]
   * [Organize and Process TFC Files][SS TFC]
 * [Source Space Analysis][SourceSpace]
+  * [Source Estimation via Beamforming][SourceSpace Step 1]
+  * [Step 2 - Whole Brain Analysis][SourceSpace Step 2]
 
 [Home]: https://github.com/js545/test_wiki/wiki
 [Coregistration]: https://github.com/js545/test_wiki/wiki/Coregistration:-BESA
@@ -41,6 +42,9 @@
 [SS Overview]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#overview
 [SS TFA]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#time-frequency-analysis
 [SS TFC]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#organize-and-process-tfc-files
+
 [SourceSpace]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis
+[SourceSpace Step 1]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis#step-1-source-estimation-via-beamforming
+[SourceSpace Step 2]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis#step-2--whole-brain-analysis
 
 [FAQ]: https://github.com/js545/test_wiki/wiki/FAQ 
