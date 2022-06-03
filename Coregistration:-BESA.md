@@ -18,7 +18,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_1.png">
 </p>
 <p align="center">
-  <em> Figure 1. UPDATE CAPTION</em>
+  <em> Figure 1. Selecting MRI Coregistration in BESA Research. Must begin the coregistration process in BESA Research, in order to get the necessary digitization data to match with MRI data. Coregistration window in BESA Research and making .sfh file for coregistration. Must make the .sfh file from the parent .fif. This extracts the digitized headpoints and markers so that we can match up these points to the MRI head surface.</em>
 </p>
 
 * If not automatically opened by BESA Research, open BESA MRI  
@@ -27,7 +27,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_2.png">
 </p>
 <p align="center">
-  <em> Figure 2. UPDATE CAPTION</em>
+  <em> Figure 2. Opening BESA MRI. Can open directly from BESA Research or from stand-alone shortcut for BESA MRI. </em>
 </p>
 
   * Click Accept at prompt for software license warning. 
@@ -37,7 +37,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_3.png">
 </p>
 <p align="center">
-  <em> Figure 3. UPDATE CAPTION</em>
+  <em> Figure 3. BESA MRI opening prompt. Click ok on license prompt</em>
 </p>
 
   *  Note: If this is your first time opening or if you have recently moved projects in to the BESA MRI folder, you may have to go to File > Update Data Folder Info, then proceed. 
@@ -47,7 +47,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_4.png">
 </p>
 <p align="center">
-  <em> Figure 4. UPDATE CAPTION</em>
+  <em> Figure 4. BESA MRI update data folder info. Any time anything is added to the BESA MRI projects folder, you must manually update data folder info in order to find it within BESA MRI.</em>
 </p>
 
 *  BESA MRI will open to a Home screen with 4 main options, you will choose Start New Coregistration  
@@ -56,7 +56,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_5.png">
 </p>
 <p align="center">
-  <em> Figure 5. UPDATE CAPTION</em>
+  <em> Figure 5. BESA MRI Start Project window. Initial start point within BESA MRI. To begin a new coregistration project, select Start New Coregistration.</em>
 </p>
 
 * Options in BESA MRI 3.0 (note menu on the far right: default is none checked, can proceed as is if you don’t need individual head models [BEM/FEM]—ask about these options before choosing them.) 
@@ -67,7 +67,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_6.png">
 </p>
 <p align="center">
-  <em> Figure 6. UPDATE CAPTION</em>
+  <em> Figure 6. BESA MRI initial options. Lots of options available, default none checked. Please ask senior lab members before selecting these options.</em>
 </p>
 
 * Select Input Project (the MRI to be used for this subject): 
@@ -76,7 +76,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_7.png">
 </p>
 <p align="center">
-  <em> Figure 7. UPDATE CAPTION</em>
+  <em> Figure 7. BESA MRI select input project. Select input project to find the appropriate MRI for coregistration. Select the appropriate subject ID and subsequent previously segmented T1 for your file to coregister.</em>
 </p>
 
 * Mark your Fiducials: 
@@ -85,7 +85,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_8.png">
 </p>
 <p align="center">
-  <em> Figure 8. UPDATE CAPTION</em>
+  <em> Figure 8. BESA MRI: Nasion, Left Preauricular, Right Preauricular</em>
 </p>
 
   * Nasion and Preauriculars: Here’s an example of the marks we place at digitization as a guide of where these landmarks should be. 
@@ -94,7 +94,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_9.png">
 </p>
 <p align="center">
-  <em> Figure 9. UPDATE CAPTION</em>
+  <em> Figure 9. Fiducials at digitization.</em>
 </p>
 
   * Note: Fiducial pictures are now taken for all subjects, you should consult these pictures to better match to the individual’s anatomy. Please ask for current directory of where these pictures reside for your study before beginning.  
@@ -105,7 +105,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_10.png">
 </p>
 <p align="center">
-  <em> Figure 10. UPDATE CAPTION</em>
+  <em> Figure 10. BESA MRI select coregistration file. Select the appropriate coregistration file (.sfh). Open .sfh file. Open the appropriate .sfh file for the subject to be coregistered.</em>
 </p>
 
 * Check the head surface point fit: 
@@ -115,7 +115,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_11.png">
 </p>
 <p align="center">
-  <em> Figure 11. UPDATE CAPTION</em>
+  <em> Figure 11. Outlier points to be removed.</em>
 </p>
 
   * Next, click into the Advanced Settings nearest the top of the screen. Set Electrodes to 0 and MEG Coils to 0.8 and select OK. 
@@ -125,7 +125,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_12.png">
 </p>
 <p align="center">
-  <em> Figure 12. UPDATE CAPTION</em>
+  <em> Figure 12. BESA MRI advanced settings window. Setting electrodes to 0 (none present at digitization), and MEG coils to 0.8 (slightly less weighted since just off the skin surface).</em>
 </p>
 
 * Check the fit visually by rotating the head surface and checking for points beneath the skin surface or off the head. You can also check/uncheck the head surface to look at the distribution of points. Also note the Mean Distance Error.  This is the average distance of the points from the surface of the head (surface points and HPI coils) or from whereour we marked (fiducials) following the auto-fit. We are trying to minimize this number. We generally consider a  good fit to be under 2.5 mm (especially if you are using the individual’s MRI), but anything under 3mm is acceptable. It is  important to make sure the fiducials are in a place that makes physiologic sense (see the example fiducial markers picture above) and that the head surface points and cHPI coils are in acceptable places when visually inspecting. You should try to minimize this error, within reason.  
@@ -140,7 +140,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_13.png">
 </p>
 <p align="center">
-  <em> Figure 13. UPDATE CAPTION</em>
+  <em> Figure 13. Examining fit. Always check your fit, both by examining the points on/off the head surface (can check/uncheck the surface to get a closer look) and by noting the mean distance error.</em>
 </p>
 
   * Once you have obtained acceptable fit and recorded your Mean Distance Error in your preprocessing sheet, click Finish and save the project, appending the project name to the beginning of the name, replacing the portion of the auto generated name preceding the subject name—see picture for guidance). Return to BESA Research to continue preprocessing steps.  
@@ -149,7 +149,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <img src="https://github.com/js545/test_wiki/blob/main/images/coreg_14.png">
 </p>
 <p align="center">
-  <em> Figure 14. UPDATE CAPTION</em>
+  <em> Figure 14. Saving your coregistration in BESA MRI.</em>
 </p>
 
 ## Troubleshooting
