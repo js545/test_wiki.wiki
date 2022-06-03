@@ -59,7 +59,7 @@ Now that we have walked through the process of computing spectrograms on an indi
 * Prior to running the time-frequency analysis, make sure that “update_coherence” script is run, AND check that coherence settings are uniform across participants. If the analysis does not finish running through all participants, or if there is an error during analysis, you should rerun the “update_coherence” script on your sample.   
 * Open BESA 
 * Process > Batch Scripts 
-See [master_besa_batches](https://github.com/js545/test_wiki/blob/main/sensor-space-analysis#batch) for a Sensor Space Analysis BESA batch.
+See [Batching](https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#batching-1) for a Sensor Space Analysis BESA batch.
 
 ## Organize and Process TFC Files
 
@@ -68,14 +68,14 @@ Note: First, check all of your .tfc files to ensure they all have the same param
 
 * Copy all Absolute Power .TFC files from each subject’s directory and place them into one group TFC folder. This will allow you to modify these files easily in matlab. 
 
-See [master_matlab_scripts UPDATE LINK](http://172.17.4.154/diconlabwiki/master_matlab_scripts) for Sensor Space Analysis script *
+See [Batching](https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#batching-1) for Sensor Space Analysis script *
 
 As a reminder, we removed bad sensors in BESA separately for each participant. Because of this, each participant’s file will may have a different number of sensors. As you will see later on, we run statistics on each sensor across all participants, so if there is a sensor missing in one or more people, our statistical model will not run. In other words, we need the same sensors in all participants in order to run our sensor-level analyses.  
 
 * To do this, run 'sensorspace_remove_stray_channels_TFC.m' in matlab. Select the TFC files for all the participants that you plan to include in this analysis (in the group TFC folder you created in the previous step). This matlab script will go through all of the files, and only retain the sensors that are marked as “good” across all participants. Thus, each participant’s file will have the same sensors. Again, this is necessary so that we can compute valid statistics on the TFC file data across participants. After this script runs, there will be a new .TFC file with the 'genmtg' tag added to the file name for each TFC file in the group TFC folder – these are the files that contain the sensors that were available across the full sample.  
 * Copy all new 'genmtg' .TFC files into a new separate folder. Again, this will make it easier to work with the files in matlab.  
 
-See [master_matlab_scripts UPDATE LINK](http://172.17.4.154/diconlabwiki/master_matlab_scripts) for Sensor Space Analysis script * 
+See [Batching](https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#batching-1) for Sensor Space Analysis script * 
 
 * Next, run the 'sensorspace_TFA_artificialBaseline.m' script in matlab. This will make a TFC file that contains the average amplitude/power during the baseline period across each frequency step in the whole spectrogram with the same temporal resolution as the original TFC file. This information will be used to determine the extent to which the power changes across the trial epoch. 
 
