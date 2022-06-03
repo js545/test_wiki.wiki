@@ -5,7 +5,16 @@
   * [Coregistration Steps][Coreg Steps]
 * [Preprocessing][Preprocessing]
   * [Overview][Overview]
-  * [Semi-automatically][Semi-auto]
+  * [Understanding Your Data][Understanding Your Data]
+  * [Loading Data]: [Loading Data]
+  * [File Structure]: [File Structure]
+  * [Bad/Miscellaneous Channel Exclusion]: [Bad/Miscellaneous Channel Exclusion]
+  * [Filtering]: [Filtering]
+  * [Artifact Rejection: Blinks & EKG]: [Artifact Rejection: Blinks & EKG]
+  * [Eye-Blink Removal]: [Eye-Blink Removal]
+  * [Paradigm Setup]: [Paradigm Setup]
+  * [Artifact Rejection]: [Artifact Rejection]
+
 * [Sensor Space Analysis][Sensor Space]
   * [Overview][SS Overview]
   * [Time Frequency Analysis][SS TFA]
@@ -18,7 +27,16 @@
 [Coreg Steps]: https://github.com/js545/test_wiki/wiki/Coregistration:-BESA#coregistration-steps
 [Preprocessing]: https://github.com/js545/test_wiki/wiki/Pre-processing
 [Overview]: https://github.com/js545/test_wiki/wiki/Pre-processing#overview
-[Semi-auto]: https://github.com/js545/test_wiki/wiki/Pre-processing#semi-automatically
+[Understanding Your Data]: https://github.com/js545/test_wiki/wiki/Pre-processing#understanding-your-data
+[Loading Data]: https://github.com/js545/test_wiki/wiki/Pre-processing#loading-data
+[File Structure]: https://github.com/js545/test_wiki/wiki/Pre-processing#file-structure
+[Bad/Miscellaneous Channel Exclusion]: https://github.com/js545/test_wiki/wiki/Pre-processing#bad/miscellaneous-channel-exclusion
+[Filtering]: https://github.com/js545/test_wiki/wiki/Pre-processing#Filtering
+[Artifact Rejection: Blinks & EKG]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection:blinks&ekg
+[Eye-Blink Removal]: https://github.com/js545/test_wiki/wiki/Pre-processing#eye-blink-removal
+[Paradigm Setup]: https://github.com/js545/test_wiki/wiki/Pre-processing#paradigm-setup
+[Artifact Rejection]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection
+
 [Sensor Space]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis
 [SS Overview]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#overview
 [SS TFA]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#time-frequency-analysis
