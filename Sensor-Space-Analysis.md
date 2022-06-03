@@ -171,7 +171,7 @@ Note: You can better play with spectrogram color scheme by changing the display 
 ## Batching
 
 <p align="center">
-  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_batch.jpg">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_batch.JPG">
 </p>
 <p align="center">
   <em> Batching</em>
