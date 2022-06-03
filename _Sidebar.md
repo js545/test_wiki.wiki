@@ -32,7 +32,7 @@
 [File Structure]: https://github.com/js545/test_wiki/wiki/Pre-processing#file-structure
 [Bad/Miscellaneous Channel Exclusion]: https://github.com/js545/test_wiki/wiki/Pre-processing#bad/miscellaneous-channel-exclusion
 [Filtering]: https://github.com/js545/test_wiki/wiki/Pre-processing#Filtering
-[Artifact Rejection: Blinks & EKG]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection:blinks&ekg
+[Artifact Rejection: Blinks & EKG]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection-blinks--ekg
 [Eye-Blink Removal]: https://github.com/js545/test_wiki/wiki/Pre-processing#eye-blink-removal
 [Paradigm Setup]: https://github.com/js545/test_wiki/wiki/Pre-processing#paradigm-setup
 [Artifact Rejection]: https://github.com/js545/test_wiki/wiki/Pre-processing#artifact-rejection
