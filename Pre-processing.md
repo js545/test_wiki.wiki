@@ -17,6 +17,7 @@ Note: BESA maintains directory links in many places. Moving a primary file will 
 </p>
 
 A. Gradiometers – These sensors have both a pick-up coil and compensation coil, in a configuration which makes these channels more sensitive to nearby  magnetic field generators while being less sensitive to far-away magnetic field generators. 
+
 B. Magnetometers – These sensors have only a pick-up coil, thus they are sensitive to magnetic field generators regardless of distance. The downside is that they are more noisy than gradiometers because they are more susceptible to distant environmental noise. For more information regarding MEG channels, refer to “MEG – An Introduction to Methods” pages 26-36. 
 
 C. Other channels (non-MEG) – These channels include stimulus and miscellaneous channels. 
