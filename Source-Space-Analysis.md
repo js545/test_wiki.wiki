@@ -92,5 +92,57 @@ To approximate the thresholding in VMPs to NIIs, the previously mentioned outlie
   <em> Figure 6. Neuroelf - Neuroelf open with the MNI_SAG_TAL_skullstripped.nii whole brain image loaded.</em>
 </p>
 
+<u>Loading a functional map</u> (Fig. 7)
+
+* If you're loading a .vmp image, you can simply use File > Open
+* If you're loading a .nii image, you must use File > Open file as stats
+  * Note: If you use this, a pop-up box will require you to input the type of source map (Stats type) and the Degrees of freedom. Enter “t” for Stats type, and “0” for degrees of freedom.
+* Neuroelf’s default is visualization of statistical source maps, so when loading any files it will ask you to set the statistical parameters (type of statistical test and degrees of freedom). Individual participants’ source images are pseudo-t maps, as they are maps of one-sample t-tests, per voxel, comparing neural activity during the active period of a trial to the neural activity during the baseline period of a trial. They are “pseudo-t” and not “t” because trials are treated as participants in the calculation, as well as other slight differences. Thus, the values should be understood as mapping amplitude differences between active and baseline periods.
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_7.png">
+</p>
+<p align="center">
+  <em> Figure 7. Neuroelf - Neuroelf open with source map image loaded.</em>
+</p>
+
+* Thresholds: Setting the threshold is a way to mask out activity values below the lower bound. Any activity value above the upper bound will become the same color (Fig. 8).
+* If you have a statistical map (comparing two groups, for example) you can use the p-value dropdown, as long as there are “real” degrees of freedom entered in. 
+  * Once this is done, Neuroelf will compute the activity value relating to that statistical map (I.e., t-value, correlation-value, F-value, etc), significant at the designated p-value. Then, you can adjust your thresholds accordingly to mask out the statistical values below your lowest threshold.
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_8.png">
+</p>
+<p align="center">
+  <em> Figure 8. Neuroelf - Thresholds</em>
+</p>
+
+<i> Determining Outliers </u>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_9.png">
+</p>
+<p align="center">
+  <em> Figure 9. Outlier visualization with Neuroelf</em>
+</p>
+
+### Statistics with NII (short for nifti) or VMP Wizard
+Open the software
+* In Matlab, enter: NII_Wizard
+  * NII Wizard (Fig. 10) is an in-house statistical software (care of Dr. Alex Wiesman, previous doctoral student in DICoN lab) that allows us to do basic voxel-wise statistics on our NII files. To do these basic transformations and statistics, .dat files (derived from BESA) must first be transformed into .nii files using the sourcespace_wholebrain_convert_DAT2NII (hyperlink here) function. We will be using this statistical package jointly with a free, open-source visualization software called <i>neuroelf</i>
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/source_10.png">
+</p>
+<p align="center">
+  <em> Figure 10. NII Wizard</em>
+</p>
+
+
+
+
+
+
+
 
 
