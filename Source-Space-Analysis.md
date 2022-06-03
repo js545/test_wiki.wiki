@@ -46,8 +46,8 @@ Computing a TFC:
 </p>
 
 * Click Go, and it will calculate the cross spectral density (Fig. 5) 
-  * <b><i>Note: The length of the target window in milliseconds must be equal to the baseline length and visa-versa.
-  * Note: When beamforming by hand, select gradiometers in the main page after the TFC loads. </b></i>
+  * <b><i>Note: The length of the target window in milliseconds must be equal to the baseline length and visa-versa.</b></i>
+  * <b><i>Note: When beamforming by hand, select gradiometers in the main page after the TFC loads. </b></i>
 
 
 
