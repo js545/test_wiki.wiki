@@ -7,6 +7,8 @@
   * [Overview][Overview]
   * [Semi-automatically][Semi-auto]
 * [Sensor Space Analysis][Sensor Space]
+  * [Overview][SS Overview]
+  * [Time Frequency Analysis][SS TFA]
 
 [Home]: https://github.com/js545/test_wiki/wiki
 [Coregistration]: https://github.com/js545/test_wiki/wiki/Coregistration:-BESA
@@ -16,7 +18,8 @@
 [Overview]: https://github.com/js545/test_wiki/wiki/Pre-processing#overview
 [Semi-auto]: https://github.com/js545/test_wiki/wiki/Pre-processing#semi-automatically
 [Sensor Space]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis
-
+[SS Overview]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#overview
+[SS TFA]: https://github.com/js545/test_wiki/wiki/Sensor-Space-Analysis#time-frequency-analysis
 
 
 
