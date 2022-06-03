@@ -168,6 +168,14 @@ Note: Write down where you want each window to start and stop in the time and fr
 
 Note: You can better play with spectrogram color scheme by changing the display from difference to t-values 
 
+## Batching
+
+<p align="center">
+  <img src="https://github.com/js545/test_wiki/blob/main/images/sensor_batch.png">
+</p>
+<p align="center">
+  <em> Batching</em>
+</p>
 
 
 
