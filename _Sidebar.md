@@ -20,7 +20,7 @@
   * [Organize and Process TFC Files][SS TFC]
 * [Source Space Analysis][SourceSpace]
   * [Source Estimation via Beamforming][SourceSpace Step 1]
-  * [Step 2 - Whole Brain Analysis][SourceSpace Step 2]
+  * [Whole Brain Analysis][SourceSpace Step 2]
 
 [Home]: https://github.com/js545/test_wiki/wiki
 [Coregistration]: https://github.com/js545/test_wiki/wiki/Coregistration:-BESA
