@@ -152,7 +152,7 @@ MRI coregistration is the process of linking syncing the functional data with th
   <em> Figure 14. UPDATE CAPTION</em>
 </p>
 
-## Troubleshooting: 
+## Troubleshooting
 * If your fiducials are hidden from view when first opening the file, it may be the case that the current subject’s head is slightly larger than the previous one, and the fiducials may be stuck under the skin surface. This occurs because BESA ‘remembers’ where the previous fiducials were placed for the last file completed. To fix this, try to find a head that is smaller, or go back to the previous file, then move each of the fiducial points to either the tip of the nose or top of the head, close that file, then reopen your file you were working on, move the fiducials down to their proper placement and proceed as usual. Please ask for help if you’re still having trouble, sometimes it takes a few tries. 
 
 
