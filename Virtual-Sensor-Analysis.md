@@ -15,7 +15,7 @@ Virtual sensors can provide us with more temporal and frequency information comp
 
 | Response / Activity Type | Definition | Example |
 | --- | --- | --- |
-| Evoked | Time- and phase-locked to the onset of the stimulus ![](https://github.com/js545/test_wiki/blob/main/images/virtual_2a.png) | |
+| Evoked | Time- and phase-locked to the onset of the stimulus <br /> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_2a.png) | |
 | Induced | | |
 | Spontaneous | | |
 
