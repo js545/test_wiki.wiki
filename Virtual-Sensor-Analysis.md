@@ -230,5 +230,27 @@ To run statistics and visualize the time series data, we need to import the data
 <img src="https://github.com/js545/test_wiki/blob/main/images/virtual_23.png">
 </p>
 
+* Copy the time period used in the first row, ensuring they are directly under the corresponding values. Then compute the average power/amplitude for the first time point. For relative values, remember to multiply this value by 100. Drag this formula across the time period. 
+  * Note: If you have multiple groups, you can add a column that classifies which participants are in 	each group and sort the column by group. Then you can take the average for each time point across all the participants in the group of interest. You can add a line for each group underneath and repeat the process.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_24.png">
+</p>
+
+* To create the line chart to display your time series, select the cell to the left of the averaged series of data for each time point. Then click on the Insert tab at the top, select the line chart option, and select the 2-D Line option. You can then adjust the parameters for the chart (axes titles, legends, etc.) to best visually depict the resulting time series.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_25.png">
+</p>
+
+* Repeat the steps above using the data from the relative timeseries.
+
+### Orientations of Virtual Sensors
+
+The virtual sensors in BESA have two orthogonal orientations that are fixed and do not change according to the data. In other words, the source element in the specified region has two orthogonal orientations, thus providing two times series of activity in orthogonal dimensions. Such orientations can be useful for capturing activity near sulcal/gyral transitions. Some task paradigms have a clearly defined dominant orientation, such as motor and somatosensory tasks. For most higher-order cognitive paradigms (e.g., flanker), we do not typically expect that one orientation will be more dominant over the other orientation, and thus, we would opt to vector sum to the two orientations rather than select the dominant orientation. Depending on the task paradigm, you may go with a dominant orientation or a vector sum (which gets information from both orientations). However, if you vector sum the orientations and see a flat line in one orientation, you can go select the dominant orientation to better represent your data.
+
+
+
+
 
 
