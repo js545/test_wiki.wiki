@@ -58,7 +58,7 @@
 [Virtual Overview]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#overview
 [Virtual Peak Voxel]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#Virtual-Sensor-Versus-Peak-Voxel
 [Virtual Analysis]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#How-to-Conduct-a-Virtual-Sensor-Analysis
-[Virtual Montage]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#Virtual-Sensor-Montage-(MTG)-Creation
+[Virtual Montage]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#Virtual-Sensor-Montage-MTG-Creation
 [Virtual TS]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#extract-time-series
 [Virtual Stats]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#run-statistics
 
