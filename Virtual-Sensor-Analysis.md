@@ -98,11 +98,137 @@ So far, each participant that was included in the batch has a file for each sour
 
 * Move your absolute and relative virtual sensor TFC files into a common folder within your project folder that is labeled with the source of interest
 
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_14.png">
+</p>
+
 * Remember that we chose these virtual sensors from our specific time-frequency bins of interest we used in beamforming; thus, we want to extract the time series of activity in that frequency band rather than looking at all the frequencies. To do this on the Absolute files, run:
 ```matlab
 sourcespace_virtSens_TFA_extract_timeSeries(startFreq,endFreq)
 ```
+  * For example, if your window is from 10-14Hz, enter: 
+```matlab
+sourcespace_virtSens_TFA_extract_timeSeries(10, 14)
+```
+* The extracted time series files (*_Timeseries.tfc) will be saved in the “Absolute” folder. Create a new folder within this folder to place these files in. Now we have to select either dominant orientation or vector sum, depending on our dataset. Once this decision is made, go into the new Timeseries folder to run either the dominant orientation scripts or the vector sum scripts. 
 
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_15.png">
+</p>
+
+<b>Reminder</b>: for the Boot Camp data set, we will be using the dominant orientation scripts. 
+
+### Dominant Orientation
+
+* To look at spontaneous activity or absolute responses, go into your “Absolute” folder in MATLAB, then open the “Extracted Timeseries” folder so that your *_Timeseries.tfc files are visible on the left side of the MATLAB window.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_16.png">
+</p>
+
+* Run the function: 
+```matlab
+sourcespace_virtSens_findDominantOrientation(selection_method, concat)
+```
+
+* (See MATLAB Scripts) on the absolute files containing all the *_Timeseries.tfc files. For example, to look at spontaneous activity and the absolute amplitude/poweracross the active period, we will use the following inputs:
+```matlab
+sourcespace_virtSens_findDominantOrientation('ABSAVG’,'y’)
+```
+  * Note: The 'y' is optional, but it concatenates the dominant orientation timeseries into a '.txt' file.
+* To look at evoked or oscillatory activity during the active period, go into your “Relative” file in MATLAB, then open the “Extracted Timeseries” folder so that your *_Timeseries.tfc files are visible on the left side of the MATLAB window.
+* Run the function  sourcespace_virtSens_findDominantOrientation(selection_method,concat) 
+(See MATLAB Scripts) on the absolute files containing all the *_Timeseries.tfc files.
+
+* For example, to look at the average increase (i.e., synchronization) in relative amplitude/power across the active period, we will use the following inputs:
+```matlab
+sourcespace_virtSens_findDominantOrientation('MAXAVG’,'y’)
+```
+
+To look at the maximum increase (i.e., synchronization) in relative amplitude/power across the active period, we will use the following inputs:
+```matlab
+sourcespace_virtSens_findDominantOrientation('PEAKMAX’,'y’)
+```
+
+To look at the average decrease (i.e., desynchronization) in relativeamplitude/power across the active period, we will use the following inputs:
+```matlab
+sourcespace_virtSens_findDominantOrientation('MINAVG’,'y’)
+```
+
+### Vector Sum 
+
+<b><u> When running both absolute and relative vector sum functions, you will want to use the ABSOLUTE amplitude/power timeseries TFCs. </b></u>
+
+<b> Absolute </b>
+
+* Go into your “Absolute” folder in MATLAB, then open the “Extracted Timeseries” folder so that your *_Timeseries.tfc files are visible on the left side of the MATLAB window. 
+* Run the function: 
+```matlab
+sourcespace_virtSens_TFA_vectorSum_timeSeries_absolute(average)
+```
+  * NOTE: input for (average) is either ('y') or ('n'). If you would like a separate file with the mean time series across all participants, enter (‘y’). If you would like to calculate the mean yourself in Excel, enter (‘n’).
+
+* To look at evoked or oscillatory activity during the active period (i.e., the relative time series), stay in the “Extracted Timeseries” folder with the absolute files containing all the *_Timeseries.tfc files.
+
+* Run the function: 
+```matlab
+sourcespace_virtSens_TFA_vectorSum_timeSeries_relative('n',-500,-450,-50,50)
+```
+
+  * In this case, the beginning of the epoch is –500 ms, the beginning of the baseline period is –450 ms, the end of the baseline period is –50 ms, and the time resolution is 50 ms (using a 1 Hz, 50 ms time-frequency resolution).
+
+## Run Statistics
+
+To run statistics and visualize the time series data, we need to import the data into Excel. You can do this by directly copying the data from MATLAB and pasting it into Excel, or you can import the resulting text files into Excel. 
+
+### Copying from MATLAB to Excel
+
+* To run statistics and visualize the time series data, we need to import the data into Excel. You can do this by directly copying the data from MATLAB and pasting it into Excel, or you can import the resulting text files into Excel. 
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_17.png">
+</p>
+
+* Click anywhere within the Editor and click Cntrl A to select all the data and Cntrl C to copy.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_18.png">
+</p>
+
+* Open up an Excel spreadsheet. In the first tab, past the file names in the first column on the left.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_19.png">
+</p>
+
+* Go back to MATLAB, and select the text file containing your absolute time series data.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_20.png">
+</p>
+
+* Click into the text file in the MATLAB Editor and click Cntrl A and Cntrl C to select and copy the data.
+* Go back to the Excel spreadsheet and paste the data, starting in cell B2.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_21.png">
+</p>
+
+* Next, we will create the headers which will be each time point across the full epoch in the same increments as our time resolution.
+  * In the example shown below, the beginning of the epoch is –500, and the time resolution is 50 ms, so our time points are in increments of 50 ms. In cell B1, we will type –500 (or the beginning of your epoch), and in C1, we will type –450. We can highlight these two cells and place the cursor at the bottom right corner of the highlighted cells until there is a black crosshair. Using the crosshair, drag the series down the first row until you reach the end of the data. This number should be the same number as the end of your epoch.
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_22.png">
+</p>
+
+* Insert a column to the right of the file names to create a new variable (e.g., the average absolute power across the baseline period). Create a descriptive name for the new variable (e.g., Absolute_Baseline_Avg_Alpha_InfFrontal). In the row below the new variable name, compute the average of the period of interest using the following formula: =average(SELECT THE CELLS FROM THE BEGINNING TO THE CELL JUST BEFORE THE END OF THE PERIOD OF INTEREST).
+  * In the example below, we are using the absolute time series, and thus we are interested in the baseline (i.e., spontaneous) period. The baseline in the example is from –450 ms to –50 ms. However, each time bin extends for 50 ms starting from the time listed in the heading to 50 ms  after that time. Because of this, we are only selecting the cells from –450 ms to –100 ms because the –100 ms bin extends from –100 ms to –50 ms. 
+  * Note: If you are using the relative time series, you will only be interested in the active period and not the baseline period. Additionally, because the relative time series values reflect a percent change in power/amplitude from the baseline period, you will want to multiply the average (or minimum/maximum) values by 100. For example: =100*average(ACTIVE PERIOD).
+  * Note: If you are using the relative time series, you will only be interested in the active period and not the baseline period. Additionally, because the relative time series values reflect a percent change in power/amplitude from the baseline period, you will want to multiply the average (or minimum/maximum) values by 100. For example: =100*average(ACTIVE PERIOD).
+
+<p align="center">  
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_23.png">
+</p>
 
 
 
