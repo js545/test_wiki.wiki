@@ -185,40 +185,36 @@ To run statistics and visualize the time series data, we need to import the data
 
 * To run statistics and visualize the time series data, we need to import the data into Excel. You can do this by directly copying the data from MATLAB and pasting it into Excel, or you can import the resulting text files into Excel. 
 
-<p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_17.png">
-</p>
-
 * Click anywhere within the Editor and click Cntrl A to select all the data and Cntrl C to copy.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_18.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_17.png">
 </p>
 
 * Open up an Excel spreadsheet. In the first tab, past the file names in the first column on the left.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_19.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_18.png">
 </p>
 
 * Go back to MATLAB, and select the text file containing your absolute time series data.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_20.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_19.png">
 </p>
 
 * Click into the text file in the MATLAB Editor and click Cntrl A and Cntrl C to select and copy the data.
 * Go back to the Excel spreadsheet and paste the data, starting in cell B2.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_21.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_20.png">
 </p>
 
 * Next, we will create the headers which will be each time point across the full epoch in the same increments as our time resolution.
   * In the example shown below, the beginning of the epoch is –500, and the time resolution is 50 ms, so our time points are in increments of 50 ms. In cell B1, we will type –500 (or the beginning of your epoch), and in C1, we will type –450. We can highlight these two cells and place the cursor at the bottom right corner of the highlighted cells until there is a black crosshair. Using the crosshair, drag the series down the first row until you reach the end of the data. This number should be the same number as the end of your epoch.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_22.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_21.png">
 </p>
 
 * Insert a column to the right of the file names to create a new variable (e.g., the average absolute power across the baseline period). Create a descriptive name for the new variable (e.g., Absolute_Baseline_Avg_Alpha_InfFrontal). In the row below the new variable name, compute the average of the period of interest using the following formula: =average(SELECT THE CELLS FROM THE BEGINNING TO THE CELL JUST BEFORE THE END OF THE PERIOD OF INTEREST).
@@ -227,20 +223,20 @@ To run statistics and visualize the time series data, we need to import the data
   * Note: If you are using the relative time series, you will only be interested in the active period and not the baseline period. Additionally, because the relative time series values reflect a percent change in power/amplitude from the baseline period, you will want to multiply the average (or minimum/maximum) values by 100. For example: =100*average(ACTIVE PERIOD).
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_23.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_22.png">
 </p>
 
 * Copy the time period used in the first row, ensuring they are directly under the corresponding values. Then compute the average power/amplitude for the first time point. For relative values, remember to multiply this value by 100. Drag this formula across the time period. 
   * Note: If you have multiple groups, you can add a column that classifies which participants are in 	each group and sort the column by group. Then you can take the average for each time point across all the participants in the group of interest. You can add a line for each group underneath and repeat the process.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_24.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_23.png">
 </p>
 
 * To create the line chart to display your time series, select the cell to the left of the averaged series of data for each time point. Then click on the Insert tab at the top, select the line chart option, and select the 2-D Line option. You can then adjust the parameters for the chart (axes titles, legends, etc.) to best visually depict the resulting time series.
 
 <p align="center">  
-<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_25.png">
+<img src="https://github.com/js545/test_wiki/blob/main/images/virtual_24.png">
 </p>
 
 * Repeat the steps above using the data from the relative timeseries.
