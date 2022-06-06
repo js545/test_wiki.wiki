@@ -15,9 +15,9 @@ Virtual sensors can provide us with more temporal and frequency information comp
 
 | Response / Activity Type | Definition | Example |
 | --- | --- | --- |
-| Evoked | Time- and phase-locked to the onset of the stimulus <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_2a.png) | |
-| Induced | | |
-| Spontaneous | | |
+| Evoked | Time- and phase-locked to the onset of the stimulus <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_2a.png) | Somatogating response <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_2b.png) <br/> Spooner et al., 2018 |
+| Induced | Frequency-specific and stimulus-related changes in the amplitude/power of the oscillatory activity that are time-locked but not phase-locked to the stimulus <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_3a.png)| Alpha Visual Response <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_3b.png) <br/> Wiesman et al., 2018 |
+| Spontaneous | Fluctuations in dendritic currents in the absence of a task that arise from the local summation of instantaneous electrical activity across a neural population in the absence of exogenous or endogenous inputs | Baseline activity <br/> ![](https://github.com/js545/test_wiki/blob/main/images/virtual_4.png) <br/> Spooner et al., 2018|
 
 ## How to Conduct a Virtual Sensor Analysis
 
