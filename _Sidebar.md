@@ -21,6 +21,13 @@
 * [Source Space Analysis][SourceSpace]
   * [Source Estimation via Beamforming][SourceSpace Step 1]
   * [Whole Brain Analysis][SourceSpace Step 2]
+* [Virtual Sensor Analysis][Virtual]
+  * [Overview][Virtual Overview]
+  * [Virtual Sensor Versus Peak Voxel][Virtual Peak Voxel]
+  * [How to Conduct a Virtual Sensor Analysis][Virtual Analysis]
+  * [Virtual Sensor Montage (MTG) Creation][Virtual Montage]
+  * [Extract Time Series][Virtual TS]
+  * [Run Statistics][Virtual Stats]
 
 [Home]: https://github.com/js545/test_wiki/wiki
 [Coregistration]: https://github.com/js545/test_wiki/wiki/Coregistration:-BESA
@@ -46,5 +53,13 @@
 [SourceSpace]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis
 [SourceSpace Step 1]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis#step-1-source-estimation-via-beamforming
 [SourceSpace Step 2]: https://github.com/js545/test_wiki/wiki/Source-Space-Analysis#step-2--whole-brain-analysis
+
+[Virtual]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis
+[Virtual Overview]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#overview
+[Virtual Peak Voxel]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#Virtual-Sensor-Versus-Peak-Voxel
+[Virtual Analysis]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#How-to-Conduct-a-Virtual-Sensor-Analysis
+[Virtual Montage]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#Virtual-Sensor-Montage-(MTG)-Creation
+[Virtual TS]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#extract-time-series
+[Virtual Stats]: https://github.com/js545/test_wiki/wiki/Virtual-Sensor-Analysis#run-statistics
 
 [FAQ]: https://github.com/js545/test_wiki/wiki/FAQ 
